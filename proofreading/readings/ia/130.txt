@@ -1,0 +1,31 @@
+PART V
+CHAPTER XX
+A “Series” is a collection of individually dis-
+tinguishable items arranged, or considered as
+arranged, in a sequence determined by some sort
+of ascertainable law. The members of the series,—
+the individually distinguishable items,—are called
+its “ Terms.” |
+The nature of the terms, when these are con-
+sidered apart from their standings as members of
+the series, is of small consequence to the mathe-
+matician. The terms may be, let us say, peas in a
+pod, or the oscillations of a pendulum, or ridges
+and furrows in ploughland, or the stresses along a
+cantilever girder—it is all one to him. His interest
+is concentrated on the relation between the terms—
+the relation which links each term to the next and
+makes manifest the law that binds the whole into
+an ordered ‘extension.
+This characteristic relation between the terms
+may or may not affect the values of the terms them-
+selves. Thus the essential significance of a pea
+is not, that I know, greatly affected by the fact that
+it lies in a row of similar peas. But each swing
+of the pendulum owes the extent of its movement
+to the previous swing. And the stresses at any
+place in the cantilever girder, due to an applied
+load at the girder end, depend for their magnitudes
+upon the particular relation connecting the series
+of stresses along the structure. (For instance, in
+123
