@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+build/*.tmp.epub
+
+# Full-resolution page images of the 1929 scan (122 MB, over GitHub's file limit), from the Internet Archive item
+# DunneAnExperimentWithTime (Dunne-AnExperimentWithTime_jp2.zip). Used only for close-up crops.
+original/*page images.zip
