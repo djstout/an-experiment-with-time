@@ -15,6 +15,7 @@ Two OCRs rarely make the same mistake, so the first two kinds are usually the ed
 into proofreading/book-errors.md as "Reading:" rows, with the page and the word, and are not listed again.
 """
 import html
+import unicodedata
 import re
 import sys
 import zipfile
@@ -44,6 +45,8 @@ def tokens(text):
     text = text.replace("′", "'").replace("″", "''")
     text = re.sub(r"-\s*\n\s*", "", text)          # line-end hyphens in the readings
     text = re.sub(r"(?<=\w)-(?=\w)", "", text)
+    text = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))     # Brahmā
+    text = text.replace("æ", "ae").replace("Æ", "Ae").replace("œ", "oe").replace("Œ", "Oe")      # anæsthesia
     return [norm_word(w) for w in re.findall(r"[A-Za-z0-9]+(?:['’][A-Za-z]+)*", text) if norm_word(w)]
 
 

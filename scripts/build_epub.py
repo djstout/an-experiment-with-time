@@ -69,7 +69,33 @@ PRESS_PAGES = range(221, 223)
 # once on that page.
 # ---------------------------------------------------------------------------------------------------------------
 
+LIST, ROW, CELL = "\x06", "\x07", "\x08"     # a short list in two columns: LIST row ROW row …, each row term CELL text
+
+
+SIGNED, ADDRESS, LINE = "\x10", "\x11", "\x12"   # a signature, set right; an address, set left; a line break in them
+
+
+def two_columns(*rows):
+    """A list the book sets in two columns (p. 91), as one paragraph for the build."""
+    return LIST + ROW.join(f"{a}{CELL}{b}" for a, b in rows)
+
+
 PROOFREADING = [
+    # the signatures, set as printed: the names in small capitals, the letter's address line by line
+    (8, "\nJ. W. DUNNE.", "\n" + SIGNED + "J. W. DUNNE."),
+    (9, '"Yours truly,\n\n"A. S. EDDINGTON.\n\n“ OBSERVATORY, “ CAMBRIDGE, “ 1928, Feb. 1.”',
+     SIGNED + "“Yours truly," + LINE + "“A. S. EDDINGTON.\n\n"
+     + ADDRESS + "“OBSERVATORY," + LINE + "“CAMBRIDGE," + LINE + "“1928, Feb. 1.”"),
+    # p. 91: the diary of experience, a list in two columns with italic letters and primes
+    (99, "a' a pre-presentation of A.\n\na'' a re-presentation (memory) of a'.\n\nA a presentation.\n\n"
+         "a a re-presentation of A.",
+     two_columns(("<i>a</i>′", "a pre-presentation of <i>A</i>."),
+                 ("<i>a</i>″", "a re-presentation (memory) of <i>a</i>′."),
+                 ("<i>A</i>", "a presentation."),
+                 ("<i>a</i>", "a re-presentation of <i>A</i>."))),
+    # p. 27: the OCR gives the last item of the list twice
+    (36, "(3) Both processes corroborating each other.\n\n(3) Both processes corroborating each other.",
+     "(3) Both processes corroborating each other."),
     # p. 14: a former owner's pencil note in the margin of the scanned copy, not part of the book
     (23, "## But why tainted\n", ""),
     # p. 61: the "hot-cross bun" is a printed symbol, which the OCR cut out as a picture
@@ -293,7 +319,7 @@ def typeset(s):
     s = re.sub(r"\.\s?\.\s?\.", ". . .", s)
     s = s.replace("''", '"').replace("‘‘", "“").replace("’’", "”")
     s = re.sub(r"(?<![A-Za-z‘“])([A-Z])[\"”](?=[A-Z\s,.;:)—]|$)", "\\1″", s)       # O" -> O″
-    s = re.sub(r"(?<![A-Za-z‘“])([A-Z]|([a-z])\\2)['’](?=[A-Z\s,.;:)?—]|$)", "\\1′", s)  # O' -> O′, pp' -> pp′
+    s = re.sub(r"(?<![A-Za-z‘“])([A-Za-z]|([A-Za-z])\2)['’](?=[A-Z\s,.;:)?—]|$)", "\\1′", s)  # O′, a′, AA′, pp′
     # straight double quotes: opening after a space, a dash, a bracket or the start; closing otherwise
     s = double_quotes(s)
     s = re.sub(r"“\s+", "“", s)
@@ -331,6 +357,11 @@ def small_caps_opening(s):
     return s
 
 
+def author_note(s):
+    """A note that opens "Author's Note.—" (p. viii) sets those words in small capitals, as printed."""
+    return re.sub(r"^Author’s Note\.—", '<span class="sc">Author’s Note</span>.—', s)
+
+
 def run_in(s):
     """Paragraphs that open with a run-in heading in capitals ("MEMORY-TRAIN.—Now, …")."""
     m = re.match(r"([A-Z][A-Z\-’' ]{2,}[A-Z])\.—", s)
@@ -351,11 +382,15 @@ def pb(label):
 
 def runs_on(prev, text):
     """Does `text` continue the paragraph `prev`? Only when `prev` stops mid-sentence."""
+    if any(c in prev or c in text for c in (SIGNED, ADDRESS)):
+        return False
     prev = re.sub(r"\x03[^\x04]*\x04|</?i>|\x05", "", prev).rstrip()
     if not prev or prev.upper() == prev:          # a headline in capitals ("EXPEDITION AT KHARTOUM")
         return False
     if prev.endswith("-") and not prev.endswith("--"):
         return True
+    if re.search(r"[;—,]$", prev) and re.match(r"(?:\x03[^\x04]*\x04)*[a-z]{2,}\b", text):
+        return True                               # "seeking for trouble; | and the layman", "of Time— | aware, that is"
     return bool(re.search(r"[A-Za-z0-9,]$", prev)) and not re.match(r"\*\s", text)
 
 
@@ -542,6 +577,18 @@ def render_items(sec, first_word_caps=True):
             out.append(f'<p class="scene-break">{typeset(marks)}* * *</p>')
             first = True
             continue
+        if LIST in text:
+            m = re.match(r"((?:\x03[^\x04]*\x04)*)" + LIST + "(.*)", text, re.S)
+            rows = "".join(f'<tr><td class="term">{typeset(a)}</td><td>{typeset(b)}</td></tr>'
+                           for a, b in (r.split(CELL) for r in m.group(2).split(ROW)))
+            out.append(f'{typeset(marks + m.group(1))}<table class="two-columns">{rows}</table>')
+            continue
+        if SIGNED in text or ADDRESS in text:
+            cls = "signed" if SIGNED in text else "address"
+            t = typeset(text.replace(SIGNED, "").replace(ADDRESS, "")).replace(LINE, "<br/>")
+            t = re.sub(r"[A-Z][A-Z. ]*[A-Z]{2,}", lambda m: f'<span class="sc">{m.group().title()}</span>', t)
+            out.append(f'<p class="{cls}">{t}</p>')
+            continue
         small_type = SMALL in text
         t = typeset(text.replace(SMALL, ""))
 
@@ -578,7 +625,7 @@ def notes_html(sec, nrefs):
     asides = []
     for k, (pdf, text) in enumerate(sec.notes, 1):
         asides.append(f'<aside class="footnote" epub:type="footnote" role="doc-footnote" id="note{k}">'
-                      f'<p><a class="fn-back" href="#ref{k}" title="Back to the text">*</a> {typeset(text)} '
+                      f'<p><a class="fn-back" href="#ref{k}" title="Back to the text">*</a> {author_note(typeset(text))} '
                       f'<span class="fn-page">(p. {page_label(pdf)})</span></p></aside>')
     return ('<section class="footnotes" epub:type="footnotes" role="doc-endnotes">'
             '<h2 class="footnotes-heading">Footnote' + ("s" if len(asides) > 1 else "") + "</h2>"
@@ -672,6 +719,9 @@ def render_press(sec):
             if text.upper() == text and "AMERICAN" in text:
                 out.append(f'<h2 class="section-heading">{typeset(marks)}Two American Press Notices</h2>')
             else:
+                # the reviewer's name in small capitals, as printed ("H. G. Wells in The Sunday Express")
+                t = after_marks(t, lambda x: re.sub(r"^[A-Z][A-Z. ’']*[A-Z]{2,}\b",
+                                                    lambda m: f'<span class="sc">{m.group().title()}</span>', x))
                 out.append(f'<p class="press-source">{t}</p>')
         else:
             out.append(f'<blockquote class="press"><p class="first">{t}</p></blockquote>')
@@ -684,7 +734,7 @@ def render_press(sec):
 
 
 # The Reader's Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.2", "2026", "Daniel Stout II"
+EDITION, EDITION_YEAR, EDITOR = "1.3", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/an-experiment-with-time"
 
 
@@ -702,7 +752,8 @@ def about_page():
 A. &amp; C. Black in London in 1929. It is the first edition’s text with the corrections and additions listed in
 the author’s <a href="note.xhtml">Note on the Second Edition</a>; the differences from 1927 are not marked.</p>
 <p>The text was read from the Internet Archive’s scan of the book (<i>DunneAnExperimentWithTime</i>) and checked
-against two further readings of the same scan. The figures are cropped from the scan’s full-resolution page
+against two further readings of the same scan, and against Faded Page’s e-book of the 1939 edition. The book’s
+own misprints are kept as printed. The figures are cropped from the scan’s full-resolution page
 images. The 1929 page numbers are kept: your reader’s “go to page” uses them, and the index links to them.</p>
 <p>The book sets some passages in smaller type, “written more especially for the critic”, as Dunne explains in
 Chapter I; this edition sets them smaller too, and restores the book’s italics. Both were recovered by measuring

@@ -8,12 +8,12 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 
 | scan page | occurrence | phrase | |
 | --- | --- | --- | --- |
-| 9 | 1 | Einstein for the purpose of his theory | |
-| 9 | 1 | Extract (by | |
+| 9 | 1 | Einstein for the purpose of his theory | drop |
+| 9 | 1 | Extract (by | drop |
 | 9 | 1 | Feb | |
-| 9 | 1 | a letter written by Professor | |
-| 9 | 1 | referred | |
-| 9 | 2 | is | |
+| 9 | 1 | a letter written by Professor | drop |
+| 9 | 1 | referred | drop |
+| 9 | 2 | is | drop |
 | 10 | 1 | bizarre | |
 | 11 | 1 | meant | |
 | 12 | 1 | description | |
@@ -401,7 +401,8 @@ Written by `scripts/find_italics.py` from the slant of each word on the scan (`s
 | 221 | 1 | in The Spectator | |
 | 221 | 1 | in The Sunday Express | |
 | 222 | 1 | Saturday Review of Literature | |
-| 222 | 1 | The Times (New | |
+| 222 | 1 | The Times (New | drop |
+| 222 | 1 | The Times (New York) | keep |
 | 222 | 1 | The Times of India | |
 | 222 | 1 | The Warrington Examiner | |
 | 222 | 1 | Time | |
@@ -423,6 +424,7 @@ Paragraphs set wholly in italic, by the words they begin with.
 | 7 | Anyone who hopes to discover an explanation even |
 | 8 | general form) is in itself a direct assertion |
 | 8 | If Time be serial, the universe as described |
+| 9 | Extract (by permission) from a letter |
 | 80 | and-blue lifeboat standing on green turf with a |
 | 113 | you can entertain without thinking of such a |
 | 158 | 1. Every Time-travelling field of presentation is contained |

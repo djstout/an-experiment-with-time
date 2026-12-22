@@ -9,3 +9,6 @@ original/*page images.zip
 
 # The typeset PDF, rebuilt from the EPUB
 build/*.pdf
+
+# FadedPage's text of the 1939 edition: public domain in Canada, not everywhere, so it is kept out of the repository
+original/An Experiment with Time (1939) - FadedPage text.html

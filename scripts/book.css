@@ -224,12 +224,15 @@ p {
 p.first {
   text-indent: 0;
 }
-p.signature {
+p.signed {
   text-indent: 0;
   text-align: right;
-  font-style: italic;
-  color: #1b355c;
   margin: 0.8em 0 1em 0;
+}
+p.address {
+  text-indent: 0;
+  margin: 0.5em 0 1em 1em;
+  font-size: 0.9em;
 }
 p.scene-break {
   text-indent: 0;
@@ -424,4 +427,17 @@ p.idx-pb {
 p.small-print {
   font-size: 0.88em;
   line-height: 1.45;
+}
+
+/* A short list the book sets in two columns (the diary of experience, p. 91) */
+table.two-columns {
+  margin: 0.6em 0 0.6em 2em;
+  border-collapse: collapse;
+}
+table.two-columns td {
+  padding: 0 0.5em 0.1em 0;
+  vertical-align: top;
+}
+table.two-columns td.term {
+  padding-right: 1.5em;
 }

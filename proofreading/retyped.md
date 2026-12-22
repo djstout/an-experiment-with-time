@@ -1,0 +1,798 @@
+# The edition and Faded Page's text
+
+Written by `scripts/compare_retyped.py`: the edition compared word by word with Faded Page's e-book of the 1939 edition, proofread by hand. Check the first list against the scan: fix the edition in `PROOFREADING` in `scripts/build_epub.py`, or record the edition's word in `proofreading/book-errors.md` as `Retyped: word, p. N`.
+
+- Faded Page and a reading of the scan disagree with the edition: **0**
+
+## Faded Page and a reading of the scan disagree with the edition (0)
+
+_None._
+
+## Other differences (560)
+
+Slips in Faded Page's text, its spellings, Dunne's later changes, and misprints kept as printed: for reading, not clearing.
+
+- p. v (scan 6): edition `extract from a letter written by professor a s eddington`, Faded Page `fp administrator before proceeding this work is in` — find on page viii an *extract from a letter written by professor a s eddington* the distinguished mathematicalphysicist and relativist
+- p. v (scan 6): edition `—`, Faded Page `begins to study selfconsciousness` — experiment with time contained one *^* or two unimportant and very
+- p. v (scan 6): edition `will be seen from the subjoined list serve merely to accentuate`, Faded Page `i grew older i had troubles enough` — text proper but these as *will be seen from the subjoined list serve merely to accentuate* without modifying the meanings of
+- p. v (scan 6): edition `modifying the meanings`, Faded Page `this one and i wanted it out` — serve merely to accentuate without *modifying the meanings* of the several sentences concerned
+- p. v (scan 6): edition `several sentences concerned page 25 line 26 association between`, Faded Page `way finally i set to work to discover what were` — modifying the meanings of the *several sentences concerned page 25 line 26 association between* the images is altered to
+- p. v (scan 6): edition `fours`, Faded Page `consciousness will` — is altered to arrangement of *fours* and noughts page 133 line
+- p. v (scan 6): edition `—`, Faded Page `not` — are hunting down it was *^* however taken by one critic
+- p. vi (scan 7): edition `—`, Faded Page `mankind it is` — is of considerable importance to *^* the proper understanding of the
+- p. vi (scan 7): edition `theory and`, Faded Page `time regress ever completed incidentally` — the proper understanding of the *theory and* it seems to have been
+- p. viii (scan 9): edition `permission from a letter written by professor a`, Faded Page `sir arthur eddington f r` — j w dunne extract by *permission from a letter written by professor a* s eddington minkowski's world referred
+- p. viii (scan 9): edition `eddington minkowski's world referred to therein is`, Faded Page `259 ii` — written by professor a s *eddington minkowski's world referred to therein is* the spacetime world adopted by
+- p. viii (scan 9): edition `spacetime world adopted by einstein for`, Faded Page `age factor 260 iii` — referred to therein is the *spacetime world adopted by einstein for* the purpose of his theory
+- p. viii (scan 9): edition `purpose of his theory`, Faded Page `new experiment 270 index 302 part` — adopted by einstein for the *purpose of his theory* i agree with you about
+- p. 2 (scan 11): edition `—`, Faded Page `in chapters xvii xix xxi xxiii xxiv and xxvi` — follow provided that he avoids *^* those occasional paragraphs in smaller
+- p. 2 (scan 11): edition `in smaller print`, Faded Page `enclosed within square brackets` — he avoids those occasional paragraphs *in smaller print* which have been written more
+- p. 2 (scan 11): edition `to`, Faded Page `from` — these words meanings rather different *to* those which the present writer
+- p. 3 (scan 12): edition `—`, Faded Page `chapter ii` — all the easier to achieve *^* briefly then let us suppose
+- p. 3 (scan 12): edition `possibly electrical`, Faded Page `—` — with currents of nervous energy *possibly electrical* in the crisscross of nerves
+- p. 8 (scan 17): edition `immediate`, Faded Page `human` — of the existence of any *immediate* observer physics is thus a
+- p. 8 (scan 17): edition `an immediate`, Faded Page `a human` — dependent upon the presence of *an immediate* observer and nonexistent in his
+- p. 8 (scan 17): edition `facts existing only in the presence of an immediate observer`, Faded Page `—` — facts with which it deals *facts existing only in the presence of an immediate observer* are dubbed mental or more
+- p. 9 (scan 18): edition `—`, Faded Page `chapter iii` — mental or more commonly psychical *^* now although it is scientifically
+- p. 9 (scan 18): edition `because`, Faded Page `where` — the psychical phenomena are different *because* the sensory organizations are different
+- p. 10 (scan 19): edition `well known`, Faded Page `very probable` — do in fact exist is *well known* and moreover it has been
+- p. 11 (scan 20): edition `however`, Faded Page `—` — the observer the general procedure *however* in every science is to
+- p. 15 (scan 24): edition `—`, Faded Page `chapter iv` — claim to anyone's serious attention *^* presentations psychology must begin then
+- p. 17 (scan 26): edition `insist`, Faded Page `argue` — memories but the physiologist would *insist* that we have no need
+- p. 17 (scan 26): edition `need`, Faded Page `right` — insist that we have no *need* to regard this internal directing
+- p. 18 (scan 27): edition `seeing`, Faded Page `observing` — description so you must be *seeing* as an image an arrangement
+- p. 19 (scan 28): edition `externalreality`, Faded Page `reality` — which you saw as impressions *externalreality* tone there is a difference
+- p. 19 (scan 28): edition `externalreality`, Faded Page `reality` — be better referred to as *externalreality* tone as compared with a
+- p. 19 (scan 28): edition `externalreality`, Faded Page `reality` — points out it retains its *externalreality* tone after it has entirely
+- p. 19 (scan 28): edition `external`, Faded Page `—` — it lacks the appearance of *external* reality again compare the true
+- p. 19 (scan 28): edition `lampshape`, Faded Page `lampshade` — shaped in outline like the *lampshape* this phenomenon is dim exhibits
+- p. 19 (scan 28): edition `externalreality`, Faded Page `reality` — all over it possesses however *externalreality* tone and is clearly an
+- p. 20 (scan 29): edition `dying`, Faded Page `fading` — phenomena quite distinct from mere *dying* impressions memorytrain now when you
+- p. 21 (scan 30): edition `—`, Faded Page `chapter v` — distinct from mere dying impressions *^* memorytrain now when you are
+- p. 27 (scan 36): edition `before we pass on to`, Faded Page `part ii` — related to that main idea *before we pass on to* the next section there is
+- p. 30 (scan 39): edition `—`, Faded Page `lost` — found that the hands had *^* only lost some two or
+- p. 30 (scan 39): edition `lost`, Faded Page `—` — that the hands had only *lost* some two or three minutes
+- p. 30 (scan 39): edition `meant`, Faded Page `suggested` — and rewinding the watch this *meant* of course that the watch
+- p. 32 (scan 41): edition `soudan`, Faded Page `sudan` — from that country to the *soudan* and i questioned them on
+- p. 38 (scan 47): edition `readings`, Faded Page `reading` — been induced either by the *readings* of the paragraphs or else
+- p. 39 (scan 48): edition `—`, Faded Page `chapter vii` — who had written those accounts *^* to my great relief the
+- p. 41 (scan 50): edition `these last`, Faded Page `the latter` — between two fields separated from *these last* by high iron railings eight
+- p. 41 (scan 50): edition `opening`, Faded Page `openings` — see if there were any *opening* by which the animal could
+- p. 43 (scan 52): edition `precepts`, Faded Page `percepts` — clear these dreams were not *precepts* impressions of distant or future
+- p. 47 (scan 56): edition `as to`, Faded Page `of` — lowestoft but had no idea *as to* the nationality of the bombarding
+- p. 49 (scan 57): edition `—`, Faded Page `part iii the experiment chapter viii` — nationality of the bombarding vessels *^* no one i imagine can
+- p. 56 (scan 64): edition `—`, Faded Page `chapter ix` — centuries universal perception and recognition *^* a little later on however
+- p. 57 (scan 65): edition `—`, Faded Page `really` — itself senseless it is difficult *^* to really believe in the
+- p. 57 (scan 65): edition `really`, Faded Page `—` — senseless it is difficult to *really* believe in the utterly meaningless
+- p. 57 (scan 65): edition `—`, Faded Page `only` — the necessary conditions hence if *^* one could devise an experiment
+- p. 57 (scan 65): edition `should`, Faded Page `might` — remembering and associating the thing *should* prove to be directly observable
+- p. 57 (scan 65): edition `every normal individual`, Faded Page `a very large number of people` — to be directly observable by *every normal individual* including the present reader the
+- p. 59 (scan 67): edition `should`, Faded Page `could` — the new hypothesis that fraction *should* contain images of both past
+- p. 60 (scan 68): edition `—`, Faded Page `of` — such a position would be *^* the class of coincidence which
+- p. 61 (scan 69): edition `almost`, Faded Page `—` — single very unusual incident or *almost* equally well from the previous
+- p. 65 (scan 73): edition `of`, Faded Page `—` — and concentrate instead on remembering *of* what you were thinking when
+- p. 65 (scan 73): edition `—`, Faded Page `chapter xi b note to third edition i append here` — find will be described in *^* the next chapter the account
+- p. 66 (scan 74): edition `—`, Faded Page `or` — he makes the experiment himself *^* upon himself personally i found
+- p. 66 (scan 74): edition `himself`, Faded Page `both` — makes the experiment himself upon *himself* personally i found this imagehunting
+- p. 69 (scan 77): edition `of`, Faded Page `—` — to endeavour instead to recollect *of* what she had been thinking
+- p. 72 (scan 80): edition `a fieldglass`, Faded Page `fieldglasses` — its middle major f took *a fieldglass* to ascertain what this stuff
+- p. 73 (scan 81): edition `story`, Faded Page `storey` — crossbeams of the unfinished upper *story* and climbed up on to
+- p. 75 (scan 83): edition `—`, Faded Page `chapter xii` — entirely out of the question *^* the situation was now a
+- p. 75 (scan 83): edition `a shared`, Faded Page `—` — to render any idea of *a shared* abnormality absurd for wholesale abnormality
+- p. 75 (scan 83): edition `for wholesale abnormality is a contradiction in terms`, Faded Page `—` — of a shared abnormality absurd *for wholesale abnormality is a contradiction in terms* indeed when one came to
+- p. 77 (scan 85): edition `—`, Faded Page `i` — and demerits of various weapons *^* was reminded of an enormous
+- p. 77 (scan 85): edition `—`, Faded Page `i` — any uptodate hunter of lions *^* wondered with some amusement what
+- p. 78 (scan 86): edition `far`, Faded Page `great` — that the range was too *far* decided to lie up alongside
+- p. 78 (scan 86): edition `—`, Faded Page `to` — track in the cornfield and *^* wait till the beast repassed
+- p. 78 (scan 86): edition `to`, Faded Page `from` — and it was entirely different *to* the other scooters in the
+- p. 80 (scan 88): edition `dream between the two waking experiences`, Faded Page `—` — in a simple open canoe *dream between the two waking experiences* mr l gibbs had previously
+- p. 81 (scan 89): edition `—`, Faded Page `dream between the two waking experiences` — limited to a few yards *^* a few days after i
+- p. 81 (scan 89): edition `to`, Faded Page `from` — of any flying machine different *to* the great metallic screwsupported clipper
+- p. 84 (scan 92): edition `benton's`, Faded Page `burton's` — with another volume r f *benton's* book of the sword opening
+- p. 85 (scan 93): edition `van`, Faded Page `von` — i tried next with baroness *van* hutten's book julia result a
+- p. 89 (scan 97): edition `—`, Faded Page `chapter xiv` — slip over the dividing line *^* there remains one more dream
+- p. 89 (scan 97): edition `taintly`, Faded Page `faintly` — sensation of the insect's soft *taintly* felt perambulations and so fortyfour
+- p. 91 (scan 99): edition `—`, Faded Page `part iv temporal endurance and temporal flow chapter xv` — very pretty mixture of experience *^* before we begin to look
+- p. 92 (scan 100): edition `—`, Faded Page `this of course is the classical objection to the notion of prophecy` — our explanation has to answer *^* furthermore this ability of the
+- p. 92 (scan 100): edition `paralyzes`, Faded Page `paralyses` — the brain apparently destroys or *paralyzes* recently formed memories there can
+- p. 93 (scan 101): edition `—`, Faded Page `chapter xvi` — be a complete psychological blank *^* it is worth noting that
+- p. 95 (scan 103): edition `—`, Faded Page `chapter xvii` — to strike it at all *^* it is never entirely safe
+- p. 95 (scan 103): edition `to`, Faded Page `from` — but in a direction different *to* any of those three that
+- p. 95 (scan 103): edition `were`, Faded Page `was` — the past nor the future *were* observable all observable phenomena lay
+- p. 99 (scan 107): edition `printed`, Faded Page `—` — this notion but the earliest *printed* treatise on the subject that
+- p. 99 (scan 107): edition `can discover`, Faded Page `have read` — on the subject that i *can discover* is a monograph by c
+- p. 99 (scan 107): edition `—`, Faded Page `nearly upright but` — little model system of lines *^* sloping in different directions but
+- p. 99 (scan 107): edition `but`, Faded Page `and` — lines sloping in different directions *but* supposedly all connected to a
+- p. 99 (scan 107): edition `—`, Faded Page `horizontal` — passed slowly downward through a *^* fluid plane which stretched at
+- p. 99 (scan 107): edition `i am indebted to mr edwin slosson for this piece of information`, Faded Page `—` — coexists which passing slowly on *i am indebted to mr edwin slosson for this piece of information* leaves in this flickering consciousness
+- p. 101 (scan 109): edition `thus`, Faded Page `then` — a dimension of space and *thus* draw diagrams exhibiting the relation
+- p. 102 (scan 110): edition `—`, Faded Page `and with the whole model arranged to work horizontally instead of vertically` — which he took into consideration *^* fig 1 the full lines
+- p. 102 (scan 110): edition `in`, Faded Page `on` — positions in space different heights *in* the page at different moments
+- p. 103 (scan 111): edition `lines`, Faded Page `fines` — actual bits of the full *lines* intersected do not really move
+- p. 103 (scan 111): edition `—`, Faded Page `really` — thing which seems to us *^* to really move over the
+- p. 103 (scan 111): edition `really`, Faded Page `—` — which seems to us to *really* move over the page is
+- p. 104 (scan 112): edition `—`, Faded Page `assumes` — call the present moment hinton *^* thus assumes that the past
+- p. 104 (scan 112): edition `assumes`, Faded Page `—` — the present moment hinton thus *assumes* that the past and the
+- p. 106 (scan 114): edition `—`, Faded Page `chapter xviii` — no such thing as time *^* to hinton there was no
+- p. 108 (scan 116): edition `relativity is a particular theory grafted on to`, Faded Page `—` — take time over its movement *relativity is a particular theory grafted on to* the general theory of timedimensional
+- p. 108 (scan 116): edition `—`, Faded Page `not merely` — the first time in history *^* the idea that different individuals
+- p. 108 (scan 116): edition `might`, Faded Page `could` — the idea that different individuals *might* hold different views regarding both
+- p. 108 (scan 116): edition `—`, Faded Page `but that such judgments would be equally valid` — space as measured by rods *^* from this minkowski deduced the
+- p. 110 (scan 118): edition `relativitist`, Faded Page `relativist` — track travelled over now the *relativitist* has a very difficult case
+- p. 110 (scan 118): edition `relativitist's`, Faded Page `relativist's` — the peculiar warpings of the *relativitist's* spacetime and that the physical
+- p. 112 (scan 120): edition `that`, Faded Page `however is quite clear upon one very important matter` — is part of relativity theory *that* the tracks before and behind
+- p. 112 (scan 120): edition `tracks before and behind`, Faded Page `time dimension for any given observer is simply` — of relativity theory that the *tracks before and behind* the position of any assumed
+- p. 112 (scan 120): edition `position of any assumed timetravelling observer possess`, Faded Page `dimension` — tracks before and behind the *position of any assumed timetravelling observer possess* in all their crosssections all
+- p. 112 (scan 120): edition `all their crosssections all`, Faded Page `which his own worldline happens to extend through` — assumed timetravelling observer possess in *all their crosssections all* the observable characteristics of a
+- p. 112 (scan 120): edition `observable characteristics of a threedimensional world of matter`, Faded Page `fourdimensional continuum chapter xix` — all their crosssections all the *observable characteristics of a threedimensional world of matter* we are now i think
+- p. 113 (scan 121): edition `three`, Faded Page `two` — i think justified in accepting *three* propositions 1 that the brain
+- p. 116 (scan 124): edition `events`, Faded Page `states of the physical world` — that time has length that *events* are positioned along that length
+- p. 117 (scan 125): edition `3 fig 3`, Faded Page `2` — time as shown in fig *3 fig 3* the answer is that such
+- p. 117 (scan 125): edition `—`, Faded Page `fig 1` — hypothesis is an unwarranted hypothesis *^* consider how the law applies
+- p. 117 (scan 125): edition `4`, Faded Page `3` — in the present case fig *4* represents the facts to be
+- p. 118 (scan 126): edition `till newton's day`, Faded Page `until the days of galileo and newton` — fact we had to wait *till newton's day* before we could exhibit such
+- p. 118 (scan 126): edition `—`, Faded Page `mathematical` — varying velocities as determined by *^* laws fig 4 now introducing
+- p. 118 (scan 126): edition `4`, Faded Page `3` — as determined by laws fig *4* now introducing a time dimension
+- p. 118 (scan 126): edition `the reader is advised to glance back at this`, Faded Page `see page 138` — we have in fig 1 *the reader is advised to glance back at this* the physical objects one dimension
+- p. 118 (scan 126): edition `4`, Faded Page `3` — dimension larger than in fig *4* in comparison with this we
+- p. 118 (scan 126): edition `3`, Faded Page `2` — this we have in fig *3* the physical objects also one
+- p. 118 (scan 126): edition `4`, Faded Page `3` — dimension larger than in fig *4* but in addition unnecessary addition
+- p. 119 (scan 127): edition `4`, Faded Page `3` — varying reciprocating motions of fig *4* and have substituted for these
+- p. 119 (scan 127): edition `3`, Faded Page `2` — this we have in fig *3* activity in the time dimension
+- p. 119 (scan 127): edition `4`, Faded Page `3` — space dimension as in fig *4* for the worldlines are being
+- p. 119 (scan 127): edition `4`, Faded Page `3` — complexity of motion of fig *4* for the growings in the
+- p. 119 (scan 127): edition `3`, Faded Page `2` — to its simplest aspect fig *3* introduces an additional and so
+- p. 119 (scan 127): edition `4`, Faded Page `3` — our choice lies between fig *4* and fig 1 according as
+- p. 119 (scan 127): edition `analyze`, Faded Page `analyse` — or do not want to *analyze* the significance of time the
+- p. 119 (scan 127): edition `3`, Faded Page `2` — students of bergsonian philosophy fig *3* seems to me to represent
+- p. 120 (scan 128): edition `4`, Faded Page `3` — attempting an analysis of fig *4* without employing the device of
+- p. 120 (scan 128): edition `—`, Faded Page `time and freewill p 221` — you speak of time flowing *^* and that obviously is what
+- p. 120 (scan 128): edition `3`, Faded Page `2` — what is represented in fig *3* pure duration thus seems to
+- p. 120 (scan 128): edition `3`, Faded Page `2` — the line ab in fig *3* but bergson sees that this
+- p. 120 (scan 128): edition `time and freewill p 221`, Faded Page `—` — seems to exhibit bergson's theory *time and freewill p 221* in a slightly different light
+- p. 121 (scan 129): edition `3`, Faded Page `2` — light the element in fig *3* which grows as a train
+- p. 121 (scan 129): edition `3`, Faded Page `2` — view of memory but fig *3* serves equally well to illustrate
+- p. 121 (scan 129): edition `3`, Faded Page `2` — is emphatic as in fig *3* they simply do not exist
+- p. 123 (scan 130): edition `—`, Faded Page `part v serial time chapter xx` — freewill is based upon that *^* a series is a collection
+- p. 126 (scan 133): edition `—`, Faded Page `chapter xxi` — circumspection mistaken for commonplace somnolence *^* whether we embark upon the
+- p. 126 (scan 133): edition `probable`, Faded Page `fantastic` — what is exhibited appears as *probable* or the reverse so long
+- p. 126 (scan 133): edition `the reverse`, Faded Page `otherwise` — exhibited appears as probable or *the reverse* so long as it follows
+- p. 127 (scan 134): edition `three`, Faded Page `—` — to satisfy himself that the *three* laws recited at the conclusion
+- p. 128 (scan 135): edition `—`, Faded Page `relation to that space in` — and the observer move in *^* the other instance again the
+- p. 128 (scan 135): edition `conscious`, Faded Page `—` — the observer and in which *conscious* observation condensed to the shifting
+- p. 129 (scan 136): edition `on our`, Faded Page `according to the` — observer's outlook on space and *on our* theory it occupies the same
+- p. 129 (scan 136): edition `—`, Faded Page `of psychoneural parallelism see page 21` — space and on our theory *^* it occupies the same spacial
+- p. 129 (scan 136): edition `spacial`, Faded Page `spatial` — theory it occupies the same *spacial* position as does that portion
+- p. 129 (scan 136): edition `spacial`, Faded Page `spatial` — phenomena we shall represent this *spacial* position of field and cerebrum
+- p. 129 (scan 136): edition `5`, Faded Page `4` — cerebrum by cd in fig *5* the upanddown dimension of the
+- p. 129 (scan 136): edition `apparent`, Faded Page `—` — of the diagram showing that *apparent* motion in space is supposed
+- p. 129 (scan 136): edition `5`, Faded Page `4` — in the space dimension fig *5* is our startingpoint it does
+- p. 130 (scan 137): edition `—`, Faded Page `time` — sent a term in the *^* series for time is not
+- p. 130 (scan 137): edition `—`, Faded Page `fig 4` — being indicated therein at all *^* to the observer whose field
+- p. 130 (scan 137): edition `spacial`, Faded Page `spatial` — field of presentation occupies the *spacial* position cd events are presented
+- p. 130 (scan 137): edition `spacial`, Faded Page `spatial` — the threedimensional limits of his *spacial* outlook phenomena in his field
+- p. 131 (scan 138): edition `5`, Faded Page `4` — an instantaneous photograph of fig *5* to avoid trouble with the
+- p. 131 (scan 138): edition `relativitists`, Faded Page `relativists` — to avoid trouble with the *relativitists* we shall assume that we
+- p. 131 (scan 138): edition `apparently`, Faded Page `—` — consider the positions which the *apparently* moving elements exhibit in that
+- p. 131 (scan 138): edition `6 a or as c'd in fig 6 b`, Faded Page `5 the dotted prolongation of this line indicating this present instant` — shown as cd in fig *6 a or as c'd in fig 6 b* we show the past and
+- p. 131 (scan 138): edition `apparently`, Faded Page `—` — and future states of the *apparently* moving elements of fig 5
+- p. 131 (scan 138): edition `5`, Faded Page `4` — apparently moving elements of fig *5* as occupying fixed positions to
+- p. 131 (scan 138): edition `or c'd`, Faded Page `—` — left and right of cd *or c'd* in a time dimension these
+- p. 131 (scan 138): edition `6 a or c'd in fig 6 b`, Faded Page `5` — fact that cd in fig *6 a or c'd in fig 6 b* is a snapshot of the
+- p. 131 (scan 138): edition `5`, Faded Page `4` — the moving elements of fig *5* at an instant of time
+- p. 131 (scan 138): edition `or c'd`, Faded Page `—` — seems to suggest that cd *or c'd* is the only field of
+- p. 133 (scan 140): edition `and it commits`, Faded Page `let` — cerebrum shown in fig 5 *and it commits* us to agreement with his
+- p. 133 (scan 140): edition `analyze`, Faded Page `analyse` — affairs which we started to *analyze* the state exhibited in fig
+- p. 133 (scan 140): edition `5`, Faded Page `4` — the state exhibited in fig *5* the elements in that diagram
+- p. 133 (scan 140): edition `apparently`, Faded Page `—` — that diagram were considered as *apparently* moving up and down in
+- p. 133 (scan 140): edition `—`, Faded Page `accompanied by changing psychological phenomena` — space dimension such motion being *^* apparent both to the owner
+- p. 133 (scan 140): edition `both`, Faded Page `—` — dimension such motion being apparent *both* to the owner of the
+- p. 133 (scan 140): edition `and to ourselves`, Faded Page `—` — owner of the pictured cerebrum *and to ourselves* the diagram was to be
+- p. 133 (scan 140): edition `motion`, Faded Page `change` — evidence of any appearance of *motion* to any observer in figs
+- p. 133 (scan 140): edition `figs 6 a and 6 b`, Faded Page `fig 5` — motion to any observer in *figs 6 a and 6 b* the lines which show the
+- p. 133 (scan 140): edition `5`, Faded Page `4` — show the elements of fig *5* in their time extension the
+- p. 133 (scan 140): edition `bands`, Faded Page `band` — in their time extension the *bands* aa or bb are considered
+- p. 133 (scan 140): edition `or bb`, Faded Page `—` — time extension the bands aa *or bb* are considered as being stationary
+- p. 134 (scan 141): edition `those bands`, Faded Page `that band` — by the various crosssections of *those bands* are not being presented to
+- p. 134 (scan 141): edition `or c'd`, Faded Page `fig 6` — at the present instant cd *or c'd* the second of our two
+- p. 134 (scan 141): edition `or c'd`, Faded Page `—` — order to show that cd *or c'd* is as we had all
+- p. 134 (scan 141): edition `5`, Faded Page `4` — statements we made regarding fig *5* the line cd or c'd
+- p. 134 (scan 141): edition `or c'd`, Faded Page `—` — fig 5 the line cd *or c'd* is still as we had
+- p. 134 (scan 141): edition `giving`, Faded Page `providing for` — and down within the field *giving* the appearance of moving elements
+- p. 134 (scan 141): edition `appearance`, Faded Page `observer effects` — within the field giving the *appearance* of moving elements as the
+- p. 134 (scan 141): edition `moving elements`, Faded Page `ordinary spatial motion` — field giving the appearance of *moving elements* as the field of presentation
+- p. 135 (scan 142): edition `analyzing`, Faded Page `analysing` — leaves us however still dissatisfied *analyzing* what was involved in our
+- p. 136 (scan 143): edition `—`, Faded Page `in the time dimension` — presentation now we cannot separate *^* that travelling field of presentation
+- p. 137 (scan 144): edition `spacial`, Faded Page `spatial` — therefore confined to the three *spacial* dimensions at right angles to
+- p. 137 (scan 144): edition `again`, Faded Page `—` — threedimensional now our first stage *again* has left us with a
+- p. 137 (scan 144): edition `or c'd`, Faded Page `—` — entity with its field cd *or c'd* is travelling neither so slowly
+- p. 137 (scan 144): edition `5`, Faded Page `4` — not indicated anywhere in fig *5* hence we mark the t
+- p. 137 (scan 144): edition `figs 7 a and 7 b`, Faded Page `fig 6` — we mark the t in *figs 7 a and 7 b* as t1 to show that
+- p. 138 (scan 145): edition `bands`, Faded Page `band` — we shall now draw the *bands* aa or bb it will
+- p. 138 (scan 145): edition `or bb`, Faded Page `as` — now draw the bands aa *or bb* it will not here matter
+- p. 138 (scan 145): edition `will not here matter which as they`, Faded Page `—` — bands aa or bb it *will not here matter which as they* would appear to an eye
+- p. 138 (scan 145): edition `either`, Faded Page `the` — bottom to top seen thus *either* band would appear as a
+- p. 138 (scan 145): edition `8`, Faded Page `7` — represented by gh in fig *8* the field cd or c'd
+- p. 138 (scan 145): edition `or c'd`, Faded Page `—` — fig 8 the field cd *or c'd* the place where our travelling
+- p. 138 (scan 145): edition `spacial`, Faded Page `spatial` — a single cerebral state a *spacial* crosssection of either of the
+- p. 138 (scan 145): edition `either of`, Faded Page `—` — state a spacial crosssection of *either of* the bands aa or bb
+- p. 138 (scan 145): edition `bands`, Faded Page `band` — crosssection of either of the *bands* aa or bb fig 8
+- p. 138 (scan 145): edition `or bb fig 8`, Faded Page `—` — either of the bands aa *or bb fig 8* the space dimension shown in
+- p. 138 (scan 145): edition `figs 7 a and 7 b`, Faded Page `fig 6` — the space dimension shown in *figs 7 a and 7 b* is here sticking out at
+- p. 138 (scan 145): edition `—`, Faded Page `fig 7` — to be intersecting the diagram *^* the view of affairs represented
+- p. 138 (scan 145): edition `8`, Faded Page `7` — of affairs represented in fig *8* may be regarded as the
+- p. 138 (scan 145): edition `analyzed`, Faded Page `analysed` — series time is exhibited and *analyzed* therein and it is shown
+- p. 138 (scan 145): edition `8`, Faded Page `7` — left to right of fig *8* in exactly the same fashion
+- p. 138 (scan 145): edition `5`, Faded Page `4` — of the elements in fig *5* the new dimension of time
+- p. 139 (scan 146): edition `5`, Faded Page `4` — angles to cd in fig *5* we shall as already said
+- p. 139 (scan 146): edition `—`, Faded Page `new` — our instantaneous photograph of our *^* working model this photograph is
+- p. 139 (scan 146): edition `8`, Faded Page `7` — represents the condition of fig *8* at that present moment we
+- p. 139 (scan 146): edition `9`, Faded Page `8` — photograph as gh in fig *9* the line pp indicating the
+- p. 139 (scan 146): edition `9`, Faded Page `8` — they thus become in fig *9* vertical lines extending up and
+- p. 139 (scan 146): edition `definite`, Faded Page `—` — fashion we have now another *definite* entity to consider the threedimensional
+- p. 140 (scan 147): edition `8`, Faded Page `7` — the present condition of fig *8* gh in fig 9 the
+- p. 140 (scan 147): edition `9`, Faded Page `8` — fig 8 gh in fig *9* the point of this intersection
+- p. 140 (scan 147): edition `8`, Faded Page `7` — this point is in fig *8* travelling along time 1 its
+- p. 140 (scan 147): edition `9`, Faded Page `8` — the g'g side of fig *9* and its positions in the
+- p. 140 (scan 147): edition `definite`, Faded Page `—` — endurance temporal extension of the *definite* intersecting entity fig 9 here
+- p. 141 (scan 148): edition `definite`, Faded Page `—` — future states of all the *definite* entities in our working model
+- p. 141 (scan 148): edition `8`, Faded Page `7` — in our working model fig *8* including the intersecting entity at
+- p. 141 (scan 148): edition `our time maps were fixed this`, Faded Page `that figure no threedimensional observer possessing a` — reason though everything else in *our time maps were fixed this* field of presentation o would
+- p. 141 (scan 148): edition `—`, Faded Page `in which there is an effect` — maps were fixed this field *^* of presentation o would have
+- p. 141 (scan 148): edition `affairs which we set out to analyze`, Faded Page `magnitude intersects with all` — that working model state of *affairs which we set out to analyze* the cerebral states would not
+- p. 141 (scan 148): edition `would`, Faded Page `in the substratum but that does` — to analyze the cerebral states *would* not be being presented to
+- p. 141 (scan 148): edition `any`, Faded Page `the ultimate` — not be being presented to *any* observer in succession either they
+- p. 141 (scan 148): edition `fixed o would fall within`, Faded Page `intersection of o'o with gh but the figure has failed to show` — only the state at the *fixed o would fall within* that category this threedimensional field
+- p. 141 (scan 148): edition `category`, Faded Page `—` — o would fall within that *category* this threedimensional field of presentation
+- p. 141 (scan 148): edition `threedimensional`, Faded Page `single unique` — fall within that category this *threedimensional* field of presentation o must
+- p. 142 (scan 149): edition `9`, Faded Page `8` — whole of gh in fig *9* the instantaneous photograph of fig
+- p. 142 (scan 149): edition `8`, Faded Page `7` — the instantaneous photograph of fig *8* at a moment of time
+- p. 142 (scan 149): edition `8`, Faded Page `7` — not become evident until fig *8* had been expanded in time
+- p. 142 (scan 149): edition `or c'd`, Faded Page `—` — of a timetravelling field cd *or c'd* within the apparently active fig
+- p. 142 (scan 149): edition `apparently`, Faded Page `—` — cd or c'd within the *apparently* active fig 5 could not
+- p. 142 (scan 149): edition `5`, Faded Page `4` — within the apparently active fig *5* could not become evident until
+- p. 142 (scan 149): edition `5`, Faded Page `4` — not become evident until fig *5* had been expanded in time
+- p. 143 (scan 150): edition `8`, Faded Page `7` — represents the condition of fig *8* at what we are considering
+- p. 144 (scan 151): edition `conscious`, Faded Page `—` — in stage 1 the ultimate *conscious* observer exhibited himself as a
+- p. 144 (scan 151): edition `conscious`, Faded Page `—` — by stage 2 the ultimate *conscious* observer exhibits himself as the
+- p. 144 (scan 151): edition `with`, Faded Page `in the same direction as` — presentation lying in and travelling *with* pp but the discovery of
+- p. 144 (scan 151): edition `—`, Faded Page `clearly then he is not the entity o'o` — in and travelling with pp *^* but the discovery of new
+- p. 144 (scan 151): edition `conscious`, Faded Page `—` — o'o is at o a *conscious* threedimensional observer for it is
+- p. 144 (scan 151): edition `conscious`, Faded Page `—` — the presence of such a *conscious* threedimensional observer at that point
+- p. 144 (scan 151): edition `the`, Faded Page `that` — diagram grows more elaborate hence *the* threedimensional field of presentation of
+- p. 144 (scan 151): edition `field`, Faded Page `section` — more elaborate hence the threedimensional *field* of presentation of our stage
+- p. 144 (scan 151): edition `presentation of our stage 1 observer`, Faded Page `o'o which happens to be at o` — hence the threedimensional field of *presentation of our stage 1 observer* turns out to be an
+- p. 144 (scan 151): edition `element`, Faded Page `entity` — turns out to be an *element* in the fourdimensional field of
+- p. 144 (scan 151): edition `2`, Faded Page `the part of ultimate` — fourdimensional field of our stage *2* observer and the discovery that
+- p. 144 (scan 151): edition `discovery`, Faded Page `observational activities of observers 1 and 2 are interrelated` — stage 2 observer and the *discovery* that there is a stage
+- p. 144 (scan 151): edition `there is a stage 2 fourdimensional observer observer 2 who is`, Faded Page `should not be difficult we began with the knowledge that` — observer and the discovery that *there is a stage 2 fourdimensional observer observer 2 who is* the ultimate conscious observer we
+- p. 144 (scan 151): edition `conscious`, Faded Page `—` — 2 who is the ultimate *conscious* observer we are seeking means
+- p. 144 (scan 151): edition `we are seeking means that our reagent`, Faded Page `—` — is the ultimate conscious observer *we are seeking means that our reagent* is at its conscious threedimen
+- p. 144 (scan 151): edition `at its conscious threedimen sional section o an element`, Faded Page `affected by successive threedimensional states of the substratum presented to him` — means that our reagent is *at its conscious threedimen sional section o an element* in the field of observer
+- p. 145 (scan 152): edition `then again`, Faded Page `travelling upward intersects the entity o'o and` — the field of observer 2 *then again* observer 1's attention which is
+- p. 145 (scan 152): edition `field 1`, Faded Page `—` — upon some particular phenomenon in *field 1* the attention of our ultimate
+- p. 145 (scan 152): edition `attention`, Faded Page `same way that he is affected by the threedimensional section` — phenomenon in field 1 the *attention* of our ultimate observer must
+- p. 145 (scan 152): edition `must also be regarded as focussed about that same phenomenon but`, Faded Page `it has to him no distinguishable threedimensional sections` — attention of our ultimate observer *must also be regarded as focussed about that same phenomenon but* the focus of observer 1
+- p. 145 (scan 152): edition `focus`, Faded Page `function` — that same phenomenon but the *focus* of observer 1 who is
+- p. 145 (scan 152): edition `threedimensional must be itself threedimensional and`, Faded Page `to abstract from` — of observer 1 who is *threedimensional must be itself threedimensional and* the focus of observer 2
+- p. 145 (scan 152): edition `focus of`, Faded Page `substratum an aspect thereof with which otherwise` — be itself threedimensional and the *focus of* observer 2 must similarly be
+- p. 145 (scan 152): edition `are`, Faded Page `can` — observer 2 how far now *are* we to say that field
+- p. 145 (scan 152): edition `to`, Faded Page `—` — how far now are we *to* say that field 2 extends
+- p. 145 (scan 152): edition `—`, Faded Page `observer 2's field let us call it` — are we to say that *^* field 2 extends along pp
+- p. 145 (scan 152): edition `imply`, Faded Page `cerebrum ceases its useful activity and disintegrates we may say` — yes but did not that *imply* that they were observable only
+- p. 146 (scan 153): edition `who was`, Faded Page `can observe` — it was really observer 2 *who was* the ultimate conscious observer of
+- p. 146 (scan 153): edition `ultimate conscious observer`, Faded Page `whole` — observer 2 who was the *ultimate conscious observer* of the successive cerebral states
+- p. 146 (scan 153): edition `its observer's attention happens to be following`, Faded Page `—` — fourdimensional field of presentation that *its observer's attention happens to be following* for some reason one particular
+- p. 146 (scan 153): edition `one particular point`, Faded Page `to be determined he allows his attention to follow observer 1` — be following for some reason *one particular point* in that field a point
+- p. 146 (scan 153): edition `—`, Faded Page `individual's journey from left to right from birth to death along` — one particular point in that *^* field a point in o
+- p. 146 (scan 153): edition `—`, Faded Page `2 we shall need` — particular point in that field *^* a point in o does
+- p. 146 (scan 153): edition `o does not affect`, Faded Page `—` — that field a point in *o does not affect* the matter a field of
+- p. 146 (scan 153): edition `matter`, Faded Page `earlier editions of this book o'o as` — o does not affect the *matter* a field of presentation is
+- p. 146 (scan 153): edition `field`, Faded Page `whole was given the name` — not affect the matter a *field* of presentation is not limited
+- p. 146 (scan 153): edition `presentation`, Faded Page `reagent 1 a reagent` — the matter a field of *presentation* is not limited to the
+- p. 146 (scan 153): edition `focus`, Faded Page `older nomenclature to avoid confusing earlier readers the section` — is not limited to the *focus* of attention vide part i
+- p. 146 (scan 153): edition `attention vide part i yes but was not`, Faded Page `this reagent or instrument which is conveying information to` — limited to the focus of *attention vide part i yes but was not* the crosssection of the diagonal
+- p. 147 (scan 154): edition `or c'd`, Faded Page `—` — so gh is like cd *or c'd* in figs 7 a or
+- p. 147 (scan 154): edition `figs 7 a or 7 b`, Faded Page `fig 6` — like cd or c'd in *figs 7 a or 7 b* a field of presentation and
+- p. 147 (scan 154): edition `9`, Faded Page `8` — in the dimensionindicator of fig *9* in order to show that
+- p. 147 (scan 154): edition `8`, Faded Page `7` — information previously provided by fig *8* in that figure o was
+- p. 147 (scan 154): edition `8`, Faded Page `7` — overcompressed view afforded by fig *8* we still have at o
+- p. 147 (scan 154): edition `section a conscious`, Faded Page `—` — proves to be merely a *section a conscious* section of his own temporal
+- p. 147 (scan 154): edition `our`, Faded Page `the` — is to be noted that *our* travelling field 2 gh must
+- p. 147 (scan 154): edition `field 2`, Faded Page `observer at` — be noted that our travelling *field 2* gh must be in its
+- p. 148 (scan 155): edition `its`, Faded Page `his` — 2 gh must be in *its* turn a line where a
+- p. 148 (scan 155): edition `a definite`, Faded Page `an` — its turn a line where *a definite* entity observer 2 intersects with
+- p. 148 (scan 155): edition `observer`, Faded Page `reagent` — line where a definite entity *observer* 2 intersects with the plane
+- p. 148 (scan 155): edition `10`, Faded Page `9` — on to infinity in fig *10* we exhibit three dimensions of
+- p. 148 (scan 155): edition `these edges have properly`, Faded Page `actually there are` — make the perspective clear but *these edges have properly* no position that we can
+- p. 148 (scan 155): edition `position that we can as yet indicate except where they mark off`, Faded Page `such boundaries at` — these edges have properly no *position that we can as yet indicate except where they mark off* the beginning and the end
+- p. 148 (scan 155): edition `the end of the extension of the cerebral substratum`, Faded Page `death` — mark off the beginning and *the end of the extension of the cerebral substratum* in time 1 the block
+- p. 148 (scan 155): edition `—`, Faded Page `but its extensions in` — cerebral substratum in time 1 *^* the block has sides but
+- p. 148 (scan 155): edition `block has sides but as yet`, Faded Page `time 2 and time 3 dimensions have` — substratum in time 1 the *block has sides but as yet* no other boundaries time 3
+- p. 148 (scan 155): edition `other boundaries`, Faded Page `limits` — sides but as yet no *other boundaries* time 3 is shown as
+- p. 149 (scan 156): edition `9`, Faded Page `8` — our instantaneous photograph of fig *9* shown in perspective the endurances
+- p. 149 (scan 156): edition `9`, Faded Page `8` — 2 extended lines in fig *9* should be shown by extending
+- p. 149 (scan 156): edition `10`, Faded Page `9` — say the plane abcd fig *10* in the present condition of
+- p. 149 (scan 156): edition `9`, Faded Page `8` — the present condition of fig *9* shown in the middle of
+- p. 149 (scan 156): edition `definite`, Faded Page `—` — by the intersection of some *definite* observing entity with the plane
+- p. 149 (scan 156): edition `9`, Faded Page `8` — the past condition of fig *9* the plane at the bottom
+- p. 150 (scan 157): edition `9`, Faded Page `8` — the future condition of fig *9* at the top of the
+- p. 150 (scan 157): edition `definite`, Faded Page `—` — field is at fb the *definite* intersecting entity reagent number 2
+- p. 151 (scan 158): edition `—`, Faded Page `see remarks at the end of the last appendix` — the subordinate dimensions of time *^* it will be noticed that
+- p. 151 (scan 158): edition `9`, Faded Page `8` — o really follows in fig *9* this path appears as o'o
+- p. 151 (scan 158): edition `10`, Faded Page `9` — as o'o but in fig *10* it appears as db we
+- p. 151 (scan 158): edition `the ultimate completed`, Faded Page `any` — each specific moving field in *the ultimate completed* diagram o's path will appear
+- p. 151 (scan 158): edition `o's`, Faded Page `that can be drawn o s` — in the ultimate completed diagram *o's* path will appear to lie
+- p. 151 (scan 158): edition `10`, Faded Page `9` — the field gh in fig *10* o appears as moving from
+- p. 151 (scan 158): edition `the ultimate`, Faded Page `a higherorder` — can only be presented to *the ultimate* observer in succession on condition
+- p. 152 (scan 159): edition `the`, Faded Page `—` — of the instants of all *the* other times in the series
+- p. 152 (scan 159): edition `—`, Faded Page `that you choose to consider` — other times in the series *^* this ultimate observer is therefore
+- p. 152 (scan 159): edition `ultimate`, Faded Page `higherorder` — times in the series this *ultimate* observer is therefore the observer
+- p. 152 (scan 159): edition `the infinity end of`, Faded Page `that place in` — the dimension of time at *the infinity end of* the series as the observer
+- p. 153 (scan 160): edition `infinitely`, Faded Page `who is in any way` — does not mean an observer *infinitely* remote in either time or
+- p. 153 (scan 160): edition `infinity here refers merely to the number of terms in the series`, Faded Page `—` — in either time or space *infinity here refers merely to the number of terms in the series* the observer in question is
+- p. 153 (scan 160): edition `conscious`, Faded Page `—` — similarly travelling and similarly dimensioned *conscious* observer observation by any such
+- p. 153 (scan 160): edition `the conscious`, Faded Page `—` — observer is observation by all *the conscious* observers pertaining to the dimensionally
+- p. 153 (scan 160): edition `and is ultimately observation by a conscious observer at infinity`, Faded Page `—` — to the dimensionally larger fields *and is ultimately observation by a conscious observer at infinity* hence since attention is only
+- p. 153 (scan 160): edition `conscious`, Faded Page `—` — only a name for concentrated *conscious* observation the attention of the
+- p. 153 (scan 160): edition `and so to the observer at infinity`, Faded Page `—` — to the dimensionally larger fields *and so to the observer at infinity* but the focus of attention
+- p. 154 (scan 161): edition `focii`, Faded Page `foci` — a dimensional centre of the *focii* of attention in all the
+- p. 154 (scan 161): edition `up to and including attention in the field at infinity`, Faded Page `—` — in all the higher fields *up to and including attention in the field at infinity* and now let us see
+- p. 155 (scan 162): edition `—`, Faded Page `chapter xxii` — be made of it all *^* our analysis has ascertained the
+- p. 155 (scan 162): edition `oddly enough`, Faded Page `note` — reply is in the affirmative *oddly enough* the first thing which emerges
+- p. 155 (scan 162): edition `first thing which emerges is something which i did not`, Faded Page `distinction drawn here between events` — the affirmative oddly enough the *first thing which emerges is something which i did not* in the smallest degree anticipate
+- p. 155 (scan 162): edition `—`, Faded Page `a system observed and observational events` — which i did not in *^* the smallest degree anticipate from
+- p. 155 (scan 162): edition `smallest degree anticipate from`, Faded Page `entire regress of time depends upon` — i did not in the *smallest degree anticipate from* the outset it was obvious
+- p. 155 (scan 162): edition `outset it was obvious`, Faded Page `fact` — smallest degree anticipate from the *outset it was obvious* that the analysis would exhibit
+- p. 155 (scan 162): edition `the analysis would exhibit 1`, Faded Page `these two classes of events cannot be allotted positions in` — outset it was obvious that *the analysis would exhibit 1* a series of fields of
+- p. 155 (scan 162): edition `—`, Faded Page `rationally` — consciousness how would you define *^* a conscious observer define him
+- p. 155 (scan 162): edition `conscious`, Faded Page `selfconscious` — how would you define a *conscious* observer define him that is
+- p. 155 (scan 162): edition `that is to say in such a fashion`, Faded Page `so` — a conscious observer define him *that is to say in such a fashion* as to distinguish him from
+- p. 155 (scan 162): edition `an unconscious observer like`, Faded Page `a nonselfconscious recorder such as` — as to distinguish him from *an unconscious observer like* a camera you would begin
+- p. 155 (scan 162): edition `—`, Faded Page `the individual in question must be aware that something which` — by enunciating the truism that *^* he is one who is
+- p. 155 (scan 162): edition `—`, Faded Page `calls himself` — enunciating the truism that he *^* is one who is aware
+- p. 155 (scan 162): edition `one who`, Faded Page `observing putting this into other words the assertion` — the truism that he is *one who* is aware of his acts
+- p. 155 (scan 162): edition `aware of his acts of observation and you would then realize`, Faded Page `—` — he is one who is *aware of his acts of observation and you would then realize* that this is equivalent to
+- p. 156 (scan 163): edition `that route`, Faded Page `the selfconscious person` — no explanation of consciousness by *that route* but it is equally clear
+- p. 156 (scan 163): edition `equally clear`, Faded Page `essential` — that route but it is *equally clear* that you have been led
+- p. 156 (scan 163): edition `you have been led`, Faded Page `he should observe this objective entity as something pertaining` — it is equally clear that *you have been led* to make a statement which
+- p. 156 (scan 163): edition `consciously`, Faded Page `—` — dimensions of time reagent 1 *consciously* reacting to the cerebral substratum
+- p. 156 (scan 163): edition `consciously`, Faded Page `—` — state of reaction is being *consciously* observed similarly reagent 2 is
+- p. 156 (scan 163): edition `consciously`, Faded Page `—` — at gh wherein it is *consciously* observing at o a presentation
+- p. 156 (scan 163): edition `10`, Faded Page `9 page 185` — of observer 3 vide fig *10* and so on to infinity
+- p. 156 (scan 163): edition `—`, Faded Page `for as far as you care` — fig 10 and so on *^* to infinity it will be
+- p. 158 (scan 165): edition `focii`, Faded Page `foci` — the dimensional centre of the *focii* of attention in all the
+- p. 158 (scan 165): edition `and so the observer at infinity`, Faded Page `—` — threedimensional field hence observer 2 *and so the observer at infinity* not only observes what observer
+- p. 158 (scan 165): edition `figs 7 a and 7 b`, Faded Page `fig 6` — of the substratum lines in *figs 7 a and 7 b* in their relation to field
+- p. 159 (scan 166): edition `spacial`, Faded Page `spatial` — which present themselves as the *spacial* groupings and spacial movements of
+- p. 159 (scan 166): edition `spacial`, Faded Page `spatial` — as the spacial groupings and *spacial* movements of enduring particles physical
+- p. 159 (scan 166): edition `focii`, Faded Page `foci` — field is surrounded by the *focii* of attention in all higher
+- p. 159 (scan 166): edition `11`, Faded Page `10 fig 10` — situation is exhibited in fig *11* the gap running up the
+- p. 160 (scan 167): edition `focii`, Faded Page `foci` — of the series of concentric *focii* it has no smallerdimensioned focus
+- p. 161 (scan 168): edition `at infinity`, Faded Page `—` — attention referable to the observer *at infinity* so it is not surprising
+- p. 161 (scan 168): edition `ultimate`, Faded Page `—` — no law which compels the *ultimate* observer to direct his attention
+- p. 161 (scan 168): edition `—`, Faded Page `last considered` — which compels the ultimate observer *^* to direct his attention to
+- p. 162 (scan 169): edition `conscious`, Faded Page `selfconscious` — himself from the trammels of *conscious* existence in fact one cannot
+- p. 163 (scan 170): edition `dies`, Faded Page `ceases to observe` — be the only observer who *dies* the reader will note i
+- p. 163 (scan 170): edition `events`, Faded Page `states of the external world` — has length and in which *events* are experienced in succession the
+- p. 163 (scan 170): edition `experienced`, Faded Page `observed` — and in which events are *experienced* in succession the case for
+- p. 163 (scan 170): edition `analyzing`, Faded Page `analysing` — we might have begun by *analyzing* what was involved in the
+- p. 164 (scan 171): edition `—`, Faded Page `higherorder` — is obvious that although the *^* observer at infinity is nothing
+- p. 164 (scan 171): edition `at infinity`, Faded Page `—` — obvious that although the observer *at infinity* is nothing more magnificent or
+- p. 164 (scan 171): edition `but`, Faded Page `than` — come to no other conclusion *but* that in dreams they were
+- p. 165 (scan 172): edition `—`, Faded Page `chapter xxiii` — dealt with on their merits *^* since all observation is the
+- p. 165 (scan 172): edition `—`, Faded Page `higherorder` — is the observation of the *^* observer at infinity all field
+- p. 165 (scan 172): edition `at infinity`, Faded Page `—` — the observation of the observer *at infinity* all field 1 thinking successive
+- p. 165 (scan 172): edition `field 1 thinking`, Faded Page `—` — the observer at infinity all *field 1 thinking* successive automatic experience of the
+- p. 165 (scan 172): edition `ultimate`, Faded Page `higherorder` — throughout the previous analysis this *ultimate* observer who be it remembered
+- p. 165 (scan 172): edition `12`, Faded Page `11` — field 2 gh in fig *12* an image b pertaining to
+- p. 165 (scan 172): edition `—`, Faded Page `fig 11` — it must be somewhere else *^* the act of writing down
+- p. 167 (scan 174): edition `the`, Faded Page `this` — instants in time 1 for *the* dreamer of course time 2
+- p. 167 (scan 174): edition `—`, Faded Page `a moment ago` — since we have allowed you *^* the power of intervening we
+- p. 169 (scan 176): edition `focii`, Faded Page `foci` — a mark all the other *focii* of concentric attention become on
+- p. 170 (scan 177): edition `or`, Faded Page `and` — other sensations as are light *or* sound it has a separate
+- p. 170 (scan 177): edition `to`, Faded Page `from` — the eyes is something different *to* exceptionally brilliant light the modern
+- p. 171 (scan 178): edition `nonfield1`, Faded Page `—` — and this is that additional *nonfield1* thinking and remembering which we
+- p. 173 (scan 180): edition `spacial`, Faded Page `spatial` — observer are mainly relations of *spacial* position and spacial motion and
+- p. 173 (scan 180): edition `spacial`, Faded Page `spatial` — relations of spacial position and *spacial* motion and that is certainly
+- p. 175 (scan 182): edition `—`, Faded Page `back` — and your gaze has flashed *^* thousands of times from the
+- p. 175 (scan 182): edition `ultimate`, Faded Page `higherorder` — the interesting conception of an *ultimate* thinker who is learning to
+- p. 176 (scan 183): edition `—`, Faded Page `higherorder` — may be latent in the *^* observer at infinity they are
+- p. 176 (scan 183): edition `at infinity`, Faded Page `—` — be latent in the observer *at infinity* they are capacities which await
+- p. 176 (scan 183): edition `ultimate`, Faded Page `higherorder` — the habit which keeps the *ultimate* observer's attention focussed in field
+- p. 176 (scan 183): edition `11`, Faded Page `10 page 194` — may find at a fig *11* a memory revival of a
+- p. 177 (scan 184): edition `10`, Faded Page `9 page 185` — 3 the substratum see fig *10* is crowded with fivedimensional phenomena
+- p. 177 (scan 184): edition `ultimate`, Faded Page `—` — this chapter we see that *ultimate* mind the mind which can
+- p. 178 (scan 185): edition `ultimate`, Faded Page `higherorder` — to be attributed to the *ultimate* observer or to be regarded
+- p. 178 (scan 185): edition `ultimate`, Faded Page `higherorder` — that if we regarded the *ultimate* observer as the responsible agent
+- p. 178 (scan 185): edition `—`, Faded Page `higherorder` — must be attributed to the *^* observer at infinity the question
+- p. 178 (scan 185): edition `at infinity`, Faded Page `—` — be attributed to the observer *at infinity* the question is really whether
+- p. 178 (scan 185): edition `—`, Faded Page `higherorder` — which is referable to the *^* observer at infinity was sharply
+- p. 178 (scan 185): edition `at infinity`, Faded Page `—` — is referable to the observer *at infinity* was sharply distinguished by the
+- p. 179 (scan 186): edition `—`, Faded Page `higherorder` — focus of attention of the *^* observer at infinity and any
+- p. 179 (scan 186): edition `at infinity`, Faded Page `—` — of attention of the observer *at infinity* and any line in the
+- p. 179 (scan 186): edition `—`, Faded Page `higherorder` — two things do coincide the *^* observer at infinity must be
+- p. 179 (scan 186): edition `at infinity`, Faded Page `—` — things do coincide the observer *at infinity* must be regarded as an
+- p. 179 (scan 186): edition `—`, Faded Page `higherorder` — is to admit that the *^* observer at infinity is an
+- p. 179 (scan 186): edition `at infinity`, Faded Page `—` — to admit that the observer *at infinity* is an individual potentially capable
+- p. 179 (scan 186): edition `—`, Faded Page `rather vaguely` — of exercising what is called *^* freewill though how far he
+- p. 179 (scan 186): edition `that he can and does direct attention in field 1`, Faded Page `—` — capability is quite another matter *that he can and does direct attention in field 1* nobody means by free will
+- p. 180 (scan 187): edition `almost unlimited`, Faded Page `immense` — please himself he has an *almost unlimited* wealth of material he is
+- p. 180 (scan 187): edition `threedimensional`, Faded Page `—` — of the twentyfour in practising *threedimensional* attention in field 1 we
+- p. 180 (scan 187): edition `in field`, Faded Page `to the experiences of observer` — twentyfour in practising threedimensional attention *in field* 1 we must live before
+- p. 181 (scan 188): edition `the universality of sleep is a remarkable feature in nature's plan`, Faded Page `—` — strange to the new conditions *the universality of sleep is a remarkable feature in nature's plan* and we must die before
+- p. 182 (scan 189): edition `—`, Faded Page `chapter xxiv` — advance to a broader understanding *^* consider now the situation represented
+- p. 182 (scan 189): edition `13`, Faded Page `12` — the situation represented in fig *13* when in absolute time field
+- p. 182 (scan 189): edition `ultimate`, Faded Page `—` — part of time 1 that *ultimate* thinker who is the observer
+- p. 182 (scan 189): edition `the ultimate`, Faded Page `this` — in any other activity of *the ultimate* observer's partially trained mind now
+- p. 182 (scan 189): edition `—`, Faded Page `fig 12` — a totally different event c *^* in the sort of life
+- p. 184 (scan 191): edition `ultimate`, Faded Page `higherorder` — intervention and consequent upon the *ultimate* thinker's interpretation of the event
+- p. 184 (scan 191): edition `ultimate`, Faded Page `higherorder` — travelledover would mean that the *ultimate* thinker would encounter the new
+- p. 184 (scan 191): edition `—`, Faded Page `higherorder` — on the part of the *^* observer at infinity where such
+- p. 184 (scan 191): edition `at infinity`, Faded Page `—` — the part of the observer *at infinity* where such movements involve a
+- p. 184 (scan 191): edition `13`, Faded Page `12` — to those shown in fig *13* but considering the degree of
+- p. 184 (scan 191): edition `interferences`, Faded Page `interference` — user of a pianola whose *interferences* with the complex performances of
+- p. 185 (scan 192): edition `determinate`, Faded Page `assured` — of o which is absolutely *determinate* in all its parts it
+- p. 191 (scan 198): edition `ultimate`, Faded Page `higherorder` — means merely pushing back the *ultimate* observer and thinker with all
+- p. 191 (scan 198): edition `ultimate`, Faded Page `—` — all unconscious save where this *ultimate* observer employs them to gain
+- p. 191 (scan 198): edition `of`, Faded Page `which is` — is as the field 3 *of* fig 9 this gives you
+- p. 191 (scan 198): edition `9`, Faded Page `8` — the field 3 of fig *9* this gives you the complete
+- p. 192 (scan 199): edition `discovery`, Faded Page `point` — shock which resulted from the *discovery* of a curious entity called
+- p. 192 (scan 199): edition `curious entity called`, Faded Page `chapter devoted to modern physics and following` — from the discovery of a *curious entity called* the quantum effected an even
+- p. 192 (scan 199): edition `quantum effected an even profounder change in`, Faded Page `lines of sir arthur eddington's identification of probability with` — a curious entity called the *quantum effected an even profounder change in* the situation the quantum appeared
+- p. 192 (scan 199): edition `—`, Faded Page `fourdimensional` — atom of a certain physical *^* quantity which had for long
+- p. 192 (scan 199): edition `perplex himself concerning the meanings of these very curious expressions`, Faded Page `includable` — the general reader need not *perplex himself concerning the meanings of these very curious expressions* in the present state of
+- p. 192 (scan 199): edition `present state`, Faded Page `world as thus conjointly described you as part` — very curious expressions in the *present state* of physics anyone who tries
+- p. 192 (scan 199): edition `physics anyone who tries to make a mental picture`, Faded Page `that composite observer retain your individuality the world` — in the present state of *physics anyone who tries to make a mental picture* of what is signified by
+- p. 193 (scan 200): edition `well advised to settle with himself that`, Faded Page `described by` — and the layman would be *well advised to settle with himself that* the word when encountered means
+- p. 193 (scan 200): edition `most fundamental thing in`, Faded Page `picture you draw shows` — is generally regarded as the *most fundamental thing in* the real world of physics
+- p. 193 (scan 200): edition `physics although`, Faded Page `affecting you if drawn as` — in the real world of *physics although* the mind passes it over
+- p. 193 (scan 200): edition `consider any atoms of action`, Faded Page `shall discuss` — enough however that if we *consider any atoms of action* in terms of serialism we
+- p. 193 (scan 200): edition `electrons in field 1 before`, Faded Page `next chapter` — as real as are the *electrons in field 1 before* the discovery of the quantum
+- p. 197 (scan 204): edition `attempted worldlines but shows them as streams`, Faded Page `interference the time 1 stretch ahead` — only breaks up any such *attempted worldlines but shows them as streams* of atoms more fundamental and
+- p. 198 (scan 205): edition `some`, Faded Page `—` — move as a whole in *some* absolute direction we have it
+- p. 199 (scan 206): edition `—`, Faded Page `remain` — probabilities to mighthavebeens they would *^* always remain of course entities
+- p. 199 (scan 206): edition `remain`, Faded Page `—` — to mighthavebeens they would always *remain* of course entities in the
+- p. 199 (scan 206): edition `very nearly in line`, Faded Page `within certain limits` — motions along time 1 keep *very nearly in line* for if the field of
+- p. 199 (scan 206): edition `—`, Faded Page `so far` — of an observer a lagged *^* behind that of an observer
+- p. 199 (scan 206): edition `and`, Faded Page `as to permit of` — that of an observer b *and* a were to intervene in
+- p. 199 (scan 206): edition `were to intervene in b's career`, Faded Page `s intervention affecting b s substratum` — an observer b and a *were to intervene in b's career* at that point in b's
+- p. 199 (scan 206): edition `that`, Faded Page `a` — intervene in b's career at *that* point in b's substratum which
+- p. 199 (scan 206): edition `in b's substratum which was level with a`, Faded Page `behind b` — b's career at that point *in b's substratum which was level with a* then b would find his
+- p. 199 (scan 206): edition `—`, Faded Page `suppose` — not happen in our experience *^* now these field 1's are
+- p. 201 (scan 208): edition `depart from the essentials of our discussion so far as to`, Faded Page `—` — in question here we may *depart from the essentials of our discussion so far as to* glance at a rather interesting
+- p. 201 (scan 208): edition `field 2`, Faded Page `—` — rather interesting question is this *field 2* network with wide spacegaps between
+- p. 201 (scan 208): edition `14`, Faded Page `13` — bc and bd in fig *14* these three lines will endure
+- p. 201 (scan 208): edition `—`, Faded Page `if we ignore relativity considerations we may say that` — planes aa'b'b bb'c'c and bb'd'd *^* these planes will be intersected
+- p. 201 (scan 208): edition `the`, Faded Page `thy` — planes will be intersected by *the* respective reagents ae ec and
+- p. 202 (scan 209): edition `by`, Faded Page `be` — ec and ed and also *by* the respective field 2's shown
+- p. 202 (scan 209): edition `it is plain enough`, Faded Page `we know` — field 2 network a'b'c'd now *it is plain enough* that the lines of the
+- p. 202 (scan 209): edition `field 2 network`, Faded Page `individual observer 2's` — that the lines of the *field 2 network* must conform to the shape
+- p. 202 (scan 209): edition `figure`, Faded Page `network` — the shape of the substratum *figure* if for example when the
+- p. 202 (scan 209): edition `field`, Faded Page `horizontal time` — if for example when the *field* 2 network is at the
+- p. 202 (scan 209): edition `network`, Faded Page `plane` — example when the field 2 *network* is at the bottom of
+- p. 202 (scan 209): edition `the bottom of the figure`, Faded Page `e` — field 2 network is at *the bottom of the figure* intervention alters the trend of
+- p. 202 (scan 209): edition `—`, Faded Page `at that point` — bottom of the figure intervention *^* alters the trend of the
+- p. 202 (scan 209): edition `lines`, Faded Page `—` — the trend of the substratum *lines* so that b'c and b'd
+- p. 202 (scan 209): edition `each other`, Faded Page `one another` — b'c and b'd depart from *each other* at a narrower angle than
+- p. 202 (scan 209): edition `corresponding field 2`, Faded Page `—` — bc and bd then the *corresponding field 2* lines must close up to
+- p. 202 (scan 209): edition `—`, Faded Page `of the individual observer 2's` — the corresponding field 2 lines *^* must close up to conform
+- p. 203 (scan 210): edition `consciously`, Faded Page `—` — is an independent entity who *consciously* observes and in a rudimentary
+- p. 203 (scan 210): edition `and in a rudimentary way interprets and thinks about`, Faded Page `—` — independent entity who consciously observes *and in a rudimentary way interprets and thinks about* those substratum contents why then
+- p. 203 (scan 210): edition `spacial`, Faded Page `spatial` — to them through all their *spacial* windings and through all their
+- p. 203 (scan 210): edition `spacial`, Faded Page `spatial` — all their interventional changes in *spacial* position obviously it may be
+- p. 203 (scan 210): edition `obviously it may`, Faded Page `fig 13 this can` — interventional changes in spacial position *obviously it may* be replied because a travelling
+- p. 203 (scan 210): edition `replied because a travelling field of presentation is merely a name`, Faded Page `accounted` — position obviously it may be *replied because a travelling field of presentation is merely a name* for that part of an
+- p. 203 (scan 210): edition `conscious observers are merely places in that general`, Faded Page `—` — that exists and the individual *conscious observers are merely places in that general* observer where he happens to
+- p. 203 (scan 210): edition `where he happens to be intersected by those particular changing parts`, Faded Page `2's as the intersections` — places in that general observer *where he happens to be intersected by those particular changing parts* of the substratum which are
+- p. 203 (scan 210): edition `are`, Faded Page `last is practically` — parts of the substratum which *are* the complex cerebra of living
+- p. 203 (scan 210): edition `complex cerebra of living organisms`, Faded Page `case` — the substratum which are the *complex cerebra of living organisms* so far as i can
+- p. 203 (scan 210): edition `i can see`, Faded Page `the denizens of` — living organisms so far as *i can see* this field in relativity theory
+- p. 203 (scan 210): edition `field`, Faded Page `planet are concerned but` — as i can see this *field* in relativity theory would be
+- p. 203 (scan 210): edition `relativity theory would be an absolute field travelling over`, Faded Page `all cases these observer 1's are distributed within` — can see this field in *relativity theory would be an absolute field travelling over* the relativitist's absolute substratum of
+- p. 204 (scan 211): edition `cerebral substrata and`, Faded Page `light lines this area travels through` — lines of intersection between the *cerebral substrata and* the universal observer may change
+- p. 204 (scan 211): edition `universal observer may change within`, Faded Page `map` — the cerebral substrata and the *universal observer may change within* the area occupied by that
+- p. 204 (scan 211): edition `it tells us that the individual observers are merely parts`, Faded Page `—` — not completely answer our question *it tells us that the individual observers are merely parts* of the general observer but
+- p. 204 (scan 211): edition `ultimate`, Faded Page `higherorder` — we have seen that the *ultimate* thinker in the series pertaining
+- p. 204 (scan 211): edition `—`, Faded Page `if we halt at this stage` — terms of mechanical brainthinking so *^* the general observer must be
+- p. 204 (scan 211): edition `general`, Faded Page `universal` — of mechanical brainthinking so the *general* observer must be throughout his
+- p. 204 (scan 211): edition `consciousness`, Faded Page `selfconsciousness` — lies at the bottom of *consciousness* and mind and he is
+- p. 204 (scan 211): edition `the`, Faded Page `an` — we may note here that *the* individual conscious observer comes into
+- p. 204 (scan 211): edition `conscious`, Faded Page `—` — note here that the individual *conscious* observer comes into existence when
+- p. 204 (scan 211): edition `—`, Faded Page `1` — that the individual conscious observer *^* comes into existence when the
+- p. 204 (scan 211): edition `this`, Faded Page `the` — the universal field 1 of *this* superlative observer reaches that point
+- p. 205 (scan 212): edition `a pointevent`, Faded Page `—` — network of the cerebral substratum *a pointevent* where the individual's bodyline a
+- p. 205 (scan 212): edition `the`, Faded Page `an` — cerebral substratum a pointevent where *the* individual's bodyline a changeable line
+- p. 205 (scan 212): edition `a changeable line of probabilities`, Faded Page `—` — pointevent where the individual's bodyline *a changeable line of probabilities* becomes distinct from the parent
+- p. 205 (scan 212): edition `since he is`, Faded Page `all intervention by an observer 2 must be` — whole time 1 length again *since he is* the provider of consciousness to
+- p. 205 (scan 212): edition `provider`, Faded Page `intervention` — again since he is the *provider* of consciousness to all those
+- p. 205 (scan 212): edition `as the ultimate provider of the individual's ability to intervene`, Faded Page `—` — must regard this superlative observer *as the ultimate provider of the individual's ability to intervene* we may sum up therefore
+- p. 205 (scan 212): edition `—`, Faded Page `at this stage` — this superlative general observer is *^* the fount of all that
+- p. 205 (scan 212): edition `consciousness`, Faded Page `selfconsciousness` — the fount of all that *consciousness* intention and intervention which underlies
+- p. 205 (scan 212): edition `—`, Faded Page `a synthetic observer` — all genealogically connected conscious life *^* and we may add that
+- p. 205 (scan 212): edition `timerange`, Faded Page `time 1 range` — than ours by the immense *timerange* and spacerange of his field
+- p. 205 (scan 212): edition `length`, Faded Page `age` — 2 and by the immense *length* of his experience as an
+- p. 205 (scan 212): edition `an ultimate`, Faded Page `a` — length of his experience as *an ultimate* thinker in that field we
+- p. 207 (scan 214): edition `consciousness`, Faded Page `selfconsciousness` — the fount of all that *consciousness* intention and intervention which underlies
+- p. 208 (scan 215): edition `—`, Faded Page `arranged in a spatial order chosen` — towards differentiation 4 it points *^* to the existence of a
+- p. 208 (scan 215): edition `incompatible`, Faded Page `an exceptionally good dreamer and though i cannot at 56 compete` — 1 filling all space not *incompatible* with relativity theory this would
+- p. 208 (scan 215): edition `provide us with at any rate the primary essential`, Faded Page `be of course a task` — with relativity theory this would *provide us with at any rate the primary essential* for the production of anything
+- p. 209 (scan 216): edition `12 19 20 22`, Faded Page `30 31 33 age factor 260 9 278 analytical devices 149` — possibility in this respect afterimpression *12 19 20 22* animism 12 13 17 26
+- p. 209 (scan 216): edition `12 13 17 26 association 10 23`, Faded Page `—` — 12 19 20 22 animism *12 13 17 26 association 10 23* 24 25 26 27 attention
+- p. 210 (scan 217): edition `dream 90`, Faded Page `dreams 123 serialism in 208 10` — association formation of anticipated in *dream 90* associational network 54 76 et
+- p. 210 (scan 217): edition `54 76`, Faded Page `68 106` — in dream 90 associational network *54 76* et seq 82 88 barrier
+- p. 210 (scan 217): edition `87 88`, Faded Page `cleugh 244 245` — between past and future 54 *87 88* coincidence 50 51 59 60
+- p. 210 (scan 217): edition `52 53 56`, Faded Page `66 8 70` — dreams recalled by waking events *52 53 56* leading up to the cause
+- p. 210 (scan 217): edition `53`, Faded Page `67` — to the cause of waking *53* associated with coming personal experiences
+- p. 210 (scan 217): edition `53`, Faded Page `68` — associated with coming personal experiences *53* composition of 54 59 forgetting
+- p. 210 (scan 217): edition `54 59 forgetting of 50 51 56 64 65`, Faded Page `68 74` — personal experiences 53 composition of *54 59 forgetting of 50 51 56 64 65* difficulty of associating with subsequent
+- p. 210 (scan 217): edition `62 63`, Faded Page `78 79` — of associating with subsequent event *62 63* range of 82 happening before
+- p. 211 (scan 218): edition `100 101 economy`, Faded Page `200 intuition compared with reason 211 212 law` — 99 dimension 99 definition of *100 101 economy* of hypotheses 117 119 eddington's
+- p. 211 (scan 218): edition `92`, Faded Page `126` — train ends at present moment *92* in bergson's theory 121 minkowski's
+- p. 211 (scan 218): edition `108`, Faded Page `145 259 moore j s 208 209` — bergson's theory 121 minkowski's world *108* motion absolute and apparent 103
+- p. 213 (scan 220): edition `200`, Faded Page `230` — field 2 of individual observers *200* et seq nietzsche's return theory
+- p. 213 (scan 220): edition `nietzsche's return theory 206`, Faded Page `nietzsche 255 observational events 189` — individual observers 200 et seq *nietzsche's return theory 206* observer serial law of 151
+- p. 213 (scan 220): edition `—`, Faded Page `observation 22 4 27 28 30 indefinite in relativity 146 147` — nietzsche's return theory 206 observer *^* serial law of 151 152
+- p. 213 (scan 220): edition `151 152 153`, Faded Page `187 188` — 206 observer serial law of *151 152 153* as thinker 185 186 190
+- p. 213 (scan 220): edition `185 186 190 191`, Faded Page `222` — 151 152 153 as thinker *185 186 190 191* synthetic embracing all individual observers
+- p. 213 (scan 220): edition `205 208`, Faded Page `229 230 232` — and contained in superlative observer *205 208* superlative spacefilling 203 et seq
+- p. 213 (scan 220): edition `203 et seq`, Faded Page `229 230 232 observer's worldline 143 7 direction of 144 6` — observer 205 208 superlative spacefilling *203 et seq* observers different individual how their
+- p. 213 (scan 220): edition `199`, Faded Page `226` — how their fields are related *199* et seq pain 169 170
+- p. 213 (scan 220): edition `—`, Faded Page `order 32 133 yet disorder 125` — are related 199 et seq *^* pain 169 170 as educative
+- p. 213 (scan 220): edition `169 170`, Faded Page `203 5` — related 199 et seq pain *169 170* as educative agent by attracting
+- p. 213 (scan 220): edition `177`, Faded Page `213 parallelism 21 23 37 psychoneural 126 particle 15 17` — attracting attention to field 1 *177* path absolute 151 185 198
+- p. 213 (scan 220): edition `—`, Faded Page `13 19 86` — absolute 151 185 198 physics *^* serialism in 195 196 probability
+- p. 213 (scan 220): edition `185 193 194`, Faded Page `221` — serialism in 195 196 probability *185 193 194* eddington's identification with action 194
+- p. 213 (scan 220): edition `192 et seq`, Faded Page `225 radiation 86` — action 194 195 196 quantum *192 et seq* railway train illustrations 127 128
+- p. 213 (scan 220): edition `127 128`, Faded Page `161 162` — et seq railway train illustrations *127 128* reagent definition of 141 142
+- p. 213 (scan 220): edition `141 142 temporal endurance of number 1 140 149`, Faded Page `182` — 127 128 reagent definition of *141 142 temporal endurance of number 1 140 149* serialism of 150 155 191
+- p. 213 (scan 220): edition `123 124 142 147 162 163 190 191`, Faded Page `157 158 176 182 195 196 222` — between terms of a series *123 124 142 147 162 163 190 191* between different observers fields 199
+- p. 213 (scan 220): edition `199`, Faded Page `229` — 191 between different observers fields *199* et seq relativity 131 132
+- p. 213 (scan 220): edition `problem treated serially 198 return theory 206 serialism 197 198 200 206`, Faded Page `223 231 280` — 132 133 192 197 198 *problem treated serially 198 return theory 206 serialism 197 198 200 206* series definition of 123 relation
+- p. 213 (scan 220): edition `123`, Faded Page `157` — 200 206 series definition of *123* relation between terms of 123
+- p. 213 (scan 220): edition `123 124 142 147 162 163 190 191 firstterm`, Faded Page `157 158 176 182 195 196 222 first term` — 123 relation between terms of *123 124 142 147 162 163 190 191 firstterm* of is lopsided 124 162
+- p. 213 (scan 220): edition `124 162 163`, Faded Page `158 195 196` — 191 firstterm of is lopsided *124 162 163* chinese boxes type of 151
+- p. 213 (scan 220): edition `151`, Faded Page `187` — 163 chinese boxes type of *151* sleep value to mind 180
+- p. 213 (scan 220): edition `203`, Faded Page `229` — 139 144 148 superlative observer *203* et seq superobserver see synthetic
+- p. 213 (scan 220): edition `162 163`, Faded Page `24 195 196 231` — superobserver see synthetic observer survival *162 163* synthetic observer 205 208 thinker
+- p. 213 (scan 220): edition `165 166 168 171 172 173 174 175 176 180 182 184`, Faded Page `22 199 200 202 206 12 216 218 220` — observer 205 208 thinker thinking *165 166 168 171 172 173 174 175 176 180 182 184* ultimate 185 186 190 191
+- p. 213 (scan 220): edition `185 186 190 191`, Faded Page `232` — 176 180 182 184 ultimate *185 186 190 191* and superlative observer 204 et
+- p. 213 (scan 220): edition `204`, Faded Page `299` — 190 191 and superlative observer *204* et seq of synthetic observer
+- p. 213 (scan 220): edition `205 208`, Faded Page `229 230 232` — et seq of synthetic observer *205 208* time activity of or in
+- p. 213 (scan 220): edition `124 125`, Faded Page `158 159 168` — or in involves infinite regress *124 125* neglect to examine regress of
+- p. 213 (scan 220): edition `124 125`, Faded Page `158 159` — neglect to examine regress of *124 125* our awareness of 157 158
+- p. 213 (scan 220): edition `157 158`, Faded Page `190 191` — 124 125 our awareness of *157 158* absolute 151 time dimension definition
+- p. 213 (scan 220): edition `151`, Faded Page `186` — awareness of 157 158 absolute *151* time dimension definition of 136
+- p. 213 (scan 220): edition `136 137 143`, Faded Page `169 170 177` — 151 time dimension definition of *136 137 143* travelling in takes absolute time
+- p. 213 (scan 220): edition `124 137 148`, Faded Page `158 243` — travelling in takes absolute time *124 137 148* in one term is space
+- p. 213 (scan 220): edition `139 144 148`, Faded Page `173 178 184` — space dimension in the next *139 144 148* arrangement of time dimensions in
+- p. 213 (scan 220): edition `161`, Faded Page `115 et seq 194` — in parallel 143 waking experiment *161* as evidence of possibility of
+- p. 215 (scan 222): edition `experimental physiologist with`, Faded Page `use of italics` — einstein with berkeley and the *experimental physiologist with* the believer in the immortality
+- p. 215 (scan 222): edition `believer`, Faded Page `author's more technical notes enclosed` — the experimental physiologist with the *believer* in the immortality of the
+- p. 215 (scan 222): edition `—`, Faded Page `have been set off by a left margin` — physiologist with the believer in *^* the immortality of the soul
+- p. 215 (scan 222): edition `immortality of the soul the author`, Faded Page `end` — with the believer in the *immortality of the soul the author* of an experiment with time
+- p. 215 (scan 222): edition `has evolved a weltanschauung profoundly stirring and fascinating in its implications`, Faded Page `by john william dunne` — of an experiment with time *has evolved a weltanschauung profoundly stirring and fascinating in its implications* 
+
+## Longer passages (219)
+
+Runs of more than a dozen words: the front matter, the 1934 additions, and notes placed apart.
+
+- p. v: 0 words in the edition, 29 in Faded Page, after “”
+- p. v: 6 words in the edition, 27 in Faded Page, after “the”: edition `reader will find on page viii…`
+- p. v: 7 words in the edition, 38 in Faded Page, after “professor a s eddington the”: edition `distinguished mathematicalphysicist and relativist as first published…`
+- p. v: 1 words in the edition, 486 in Faded Page, after “published an experiment with time”: edition `contained…`
+- p. v: 8 words in the edition, 25 in Faded Page, after “with time contained one or”: edition `two unimportant and very obvious typographical errors these…`
+- p. v: 10 words in the edition, 61 in Faded Page, after “typographical errors these have been”: edition `corrected in addition a few slight changes have been made…`
+- p. v: 4 words in the edition, 32 in Faded Page, after “have been made in the”: edition `text proper but these…`
+- p. v: 3 words in the edition, 23 in Faded Page, after “line 26 association between the”: edition `images is altered…`
+- p. v: 2 words in the edition, 23 in Faded Page, after “the images is altered to”: edition `association between…`
+- p. v: 20 words in the edition, 12 in Faded Page, after “altered to association between the”: edition `dreamimages page 36 line 20 supposed is altered to declared page 36 line 32 4 00…`
+- p. v: 13 words in the edition, 10 in Faded Page, after “to arrangement of fours and”: edition `noughts page 133 line 31 any such motion is altered to any appearance…`
+- p. v: 47 words in the edition, 2 in Faded Page, after “altered to any appearance of”: edition `motion to any observer page 137 line 9 the movements is altered to the toandfro …`
+- p. v: 2 words in the edition, 38 in Faded Page, after “hunting down it was however”: edition `taken by…`
+- p. v: 1 words in the edition, 26 in Faded Page, after “was however taken by one”: edition `critic…`
+- p. v: 84 words in the edition, 2 in Faded Page, after “taken by one critic to”: edition `mean the observer of us for this reason our is altered to the page 149 line 7 fo…`
+- p. vi: 2 words in the edition, 52 in Faded Page, after “of considerable importance to the”: edition `proper understanding…`
+- p. vi: 6 words in the edition, 57 in Faded Page, after “of the theory and it”: edition `seems to have been frequently overlooked…`
+- p. viii: 1 words in the edition, 37 in Faded Page, after “to knowledge j w dunne”: edition `extract…`
+- p. viii: 71 words in the edition, 2 in Faded Page, after “purpose of his theory i”: edition `agree with you about serialism the going on of time is not in minkowski's world …`
+- p. viii: 54 words in the edition, 0 in Faded Page, after “1 author's note this i”: edition `think no serialist can deny the inclined line o'o in fig 9 is clearly as objecti…`
+- p. 1: 76 words in the edition, 0 in Faded Page, after “case very largely was rubbish”: edition `the fact which has emerged in the present instance is precisely what on theoreti…`
+- p. 11: 56 words in the edition, 0 in Faded Page, after “of our search for knowledge”: edition `it is worth noting that from the study of a picture we may always infer a little…`
+- p. 12: 50 words in the edition, 0 in Faded Page, after “be any normally constituted individual”: edition `and this individual is the same observer as is ultimately employed in physics in…`
+- p. 16: 0 words in the edition, 54 in Faded Page, after “or less degree of intensity”
+- p. 17: 45 words in the edition, 0 in Faded Page, after “differing classes the first of”: edition `i apologize to the modern psychologist for this revival of the ancient word imag…`
+- p. 27: 289 words in the edition, 3 in Faded Page, after “we pass on to the”: edition `next section there is one aspect of psychology which had best be made perfectly …`
+- p. 29: 18 words in the edition, 0 in Faded Page, after “merely for their illustrative worth”: edition `the reader who has followed what has been written on the subject of psychologica…`
+- p. 30: 0 words in the edition, 42 in Faded Page, after “be out by several hours”
+- p. 31: 0 words in the edition, 40 in Faded Page, after “actually did at halfpast four”
+- p. 33: 6 words in the edition, 28 in Faded Page, after “by the following flaring headlines”: edition `the cape to cairo daily telegraph…`
+- p. 33: 0 words in the edition, 49 in Faded Page, after “leaders i do not know”
+- p. 54: 0 words in the edition, 149 in Faded Page, after “together in approximately equal proportions”
+- p. 57: 20 words in the edition, 0 in Faded Page, after “would mean if correct that”: edition `the phenomena in question ought to be potentially open to anyone to observe prov…`
+- p. 57: 0 words in the edition, 77 in Faded Page, after “individual including the present reader”
+- p. 58: 0 words in the edition, 146 in Faded Page, after “be seen did come later”
+- p. 61: 0 words in the edition, 88 in Faded Page, after “sort of hotcross bun thus”
+- p. 65: 0 words in the edition, 1099 in Faded Page, after “will be described in the”
+- p. 65: 0 words in the edition, 1594 in Faded Page, after “be described in the next”
+- p. 66: 0 words in the edition, 82 in Faded Page, after “described in the next chapter”
+- p. 66: 0 words in the edition, 17 in Faded Page, after “conclusive result i had expected”
+- p. 68: 0 words in the edition, 18 in Faded Page, after “reinspected after the waking events”
+- p. 70: 0 words in the edition, 32 in Faded Page, after “an excellent specimen of integration”
+- p. 72: 0 words in the edition, 45 in Faded Page, after “the notes and discover it”
+- p. 74: 0 words in the edition, 33 in Faded Page, after “results taken together were conclusive”
+- p. 75: 0 words in the edition, 46 in Faded Page, after “those results had been clearer”
+- p. 83: 0 words in the edition, 143 in Faded Page, after “indisputably to the nearby past”
+- p. 96: 0 words in the edition, 15 in Faded Page, after “glimpse of this endless array”
+- p. 97: 15 words in the edition, 0 in Faded Page, after “of a time which flows”: edition `of times one so to say embracing the other that our discoverer abandoned further…`
+- p. 99: 0 words in the edition, 78 in Faded Page, after “dimension and published in 1887”
+- p. 107: 0 words in the edition, 35 in Faded Page, after “determines which dimension is time”
+- p. 107: 35 words in the edition, 0 in Faded Page, after “were the travel of the”: edition `in the story which follows the hero is granted an amount of geometrical freedom …`
+- p. 108: 20 words in the edition, 1 in Faded Page, after “theory grafted on to the”: edition `general theory of timedimensional universes consequently its survival or demise …`
+- p. 109: 54 words in the edition, 0 in Faded Page, after “be not flat but curved”: edition `neither of these relativitist additions have any determinating influence upon th…`
+- p. 111: 217 words in the edition, 0 in Faded Page, after “sections of the track itself”: edition `the relativitists having committed themselves to the idea of motion along these …`
+- p. 114: 0 words in the edition, 14 in Faded Page, after “events as being in time”
+- p. 114: 427 words in the edition, 0 in Faded Page, after “out extension in that length”: edition `the question as to whether each individual has his own private time direction or…`
+- p. 116: 21 words in the edition, 0 in Faded Page, after “in terms of those assumptions”: edition `the reader will find this argument elaborated at greater length when we come to …`
+- p. 131: 29 words in the edition, 0 in Faded Page, after “lines enduring extending in time”: edition `a vertical spacial crosssection taken anywhere in this band will indicate what p…`
+- p. 132: 151 words in the edition, 0 in Faded Page, after “presentation in the whole extension”: edition `we note this en passant and while waiting for further light on the subject proce…`
+- p. 133: 83 words in the edition, 5 in Faded Page, after “5 and it commits us”: edition `to agreement with his complementary view of his own time endurance as something …`
+- p. 134: 2 words in the edition, 61 in Faded Page, after “arrow we do this in”: edition `figs 7…`
+- p. 134: 4 words in the edition, 48 in Faded Page, after “this in figs 7 a”: edition `and 7 b and…`
+- p. 135: 28 words in the edition, 0 in Faded Page, after “the difference to be perceived”: edition `there is no evidence here of course that such movements of attention are anythin…`
+- p. 136: 134 words in the edition, 1 in Faded Page, after “in the substratum travelled over”: edition `hence cd or c'd must be regarded as the place where this observer a timetravelli…`
+- p. 137: 0 words in the edition, 192 in Faded Page, after “an observer he is threedimensional”
+- p. 139: 0 words in the edition, 19 in Faded Page, after “selected points in this fashion”
+- p. 141: 0 words in the edition, 19 in Faded Page, after “of presentation in that fashion”
+- p. 141: 2 words in the edition, 14 in Faded Page, after “presentation in that fashion our”: edition `answer here…`
+- p. 141: 15 words in the edition, 0 in Faded Page, after “fashion our answer here is”: edition `bound to be the same as before and for the same reason though everything else…`
+- p. 141: 23 words in the edition, 6 in Faded Page, after “were fixed this field of”: edition `presentation o would have to be moving otherwise the diagrams would not be worki…`
+- p. 141: 2 words in the edition, 36 in Faded Page, after “the cerebral states would not”: edition `be being…`
+- p. 141: 14 words in the edition, 0 in Faded Page, after “being presented to any observer”: edition `in succession either they would all be being presented together or else one only…`
+- p. 141: 1 words in the edition, 19 in Faded Page, after “or else one only the”: edition `state…`
+- p. 141: 15 words in the edition, 5 in Faded Page, after “that category this threedimensional field”: edition `of presentation o must therefore always be regarded as travelling in such a fash…`
+- p. 141: 16 words in the edition, 2 in Faded Page, after “such a fashion as to”: edition `come upon the cerebral states one after another but before we consider further t…`
+- p. 141: 43 words in the edition, 1 in Faded Page, after “further the nature of this”: edition `motion let us see whether we cannot ascertain a little more about the character …`
+- p. 141: 91 words in the edition, 1 in Faded Page, after “the point o in our”: edition `definite enduring entity o'o that entity is a conscious observer our original th…`
+- p. 142: 48 words in the edition, 0 in Faded Page, after “become conscious at the field”: edition `of presentation o is a matter which we shall be able to understand when we have …`
+- p. 143: 16 words in the edition, 0 in Faded Page, after “the real and only time”: edition `it does not matter what he thinks about time or where he supposes it to extend…`
+- p. 143: 0 words in the edition, 17 in Faded Page, after “the sequence of his experiences”
+- p. 144: 0 words in the edition, 30 in Faded Page, after “in the fourdimensional field of”
+- p. 144: 0 words in the edition, 91 in Faded Page, after “the fourdimensional field of our”
+- p. 144: 0 words in the edition, 17 in Faded Page, after “our stage 2 observer and”
+- p. 145: 0 words in the edition, 21 in Faded Page, after “o an element in the”
+- p. 145: 2 words in the edition, 46 in Faded Page, after “observer 2 then again observer”: edition `1's attention…`
+- p. 145: 1 words in the edition, 33 in Faded Page, after “observer 1's attention which is”: edition `merely…`
+- p. 145: 3 words in the edition, 54 in Faded Page, after “attention which is merely a”: edition `name for concentrated…`
+- p. 145: 7 words in the edition, 74 in Faded Page, after “a name for concentrated observation”: edition `whether externally determined or otherwise was regarded…`
+- p. 145: 2 words in the edition, 22 in Faded Page, after “or otherwise was regarded as”: edition `focussed upon…`
+- p. 145: 2 words in the edition, 28 in Faded Page, after “regarded as focussed upon some”: edition `particular phenomenon…`
+- p. 145: 2 words in the edition, 19 in Faded Page, after “field 1 the attention of”: edition `our ultimate…`
+- p. 145: 1 words in the edition, 13 in Faded Page, after “the focus of observer 1”: edition `who…`
+- p. 145: 21 words in the edition, 4 in Faded Page, after “the focus of observer 2”: edition `must similarly be fourdimensional hence the threedimensional focus of observer 1…`
+- p. 145: 0 words in the edition, 173 in Faded Page, after “field 2 extends along pp”
+- p. 145: 62 words in the edition, 5 in Faded Page, after “pp from g to h”: edition `replies analogy but we are not trusting to analogy and so i must ask the reader …`
+- p. 145: 54 words in the edition, 0 in Faded Page, after “know one such observable state”: edition `the state at o but for gh to be a field of presentation from end to end all the …`
+- p. 145: 15 words in the edition, 28 in Faded Page, after “future states of the cerebrum”: edition `of fig 5 states which were all of an observable character yes but did not…`
+- p. 145: 52 words in the edition, 0 in Faded Page, after “did not that imply that”: edition `they were observable only to the conscious observer whose focus of attention was…`
+- p. 146: 18 words in the edition, 4 in Faded Page, after “the ultimate conscious observer of”: edition `the successive cerebral states in the bands aa or bb and whose focus surrounding…`
+- p. 146: 25 words in the edition, 3 in Faded Page, after “the focus of observer 1”: edition `was following field 1 so observer 2 following in this way the focus of observer …`
+- p. 146: 55 words in the edition, 2 in Faded Page, after “cerebral states vertical lines to”: edition `the left of o in fig 9 and is going to observe similarly those to the right all …`
+- p. 146: 1 words in the edition, 96 in Faded Page, after “point in that field a”: edition `point…`
+- p. 146: 2 words in the edition, 21 in Faded Page, after “a field of presentation is”: edition `not limited…`
+- p. 146: 30 words in the edition, 0 in Faded Page, after “yes but was not the”: edition `crosssection of the diagonal reagent in the substratum of field 2 an intermediar…`
+- p. 146: 17 words in the edition, 4 in Faded Page, after “no our ultimate observer is”: edition `a fourdimensional observer with a fourdimensional focus of attention covering sl…`
+- p. 146: 23 words in the edition, 4 in Faded Page, after “the substratum but observer 1”: edition `is only a threedimensional observer reacting only to threedimensional aspects in…`
+- p. 146: 18 words in the edition, 2 in Faded Page, after “2 a concrete entity at”: edition `all he is akin to a plane without thickness in a world of solids observable only…`
+- p. 146: 39 words in the edition, 0 in Faded Page, after “observable only on condition that”: edition `the solids are being observed and his observations modifications in accordance w…`
+- p. 148: 32 words in the edition, 0 in Faded Page, after “plane figure g'g h h”: edition `also that since the area around o where this observer 2 is consciously observing…`
+- p. 148: 1 words in the edition, 17 in Faded Page, after “where they mark off the”: edition `beginning…`
+- p. 150: 74 words in the edition, 0 in Faded Page, after “1 moves along time 1”: edition `the analysis will continue evidently in the same fashion to infinity there we sh…`
+- p. 151: 0 words in the edition, 80 in Faded Page, after “field 2 in time 2”
+- p. 151: 16 words in the edition, 0 in Faded Page, after “brings in the serial observer”: edition `this entity is not of course the same thing as a series of independently existin…`
+- p. 152: 300 words in the edition, 1 in Faded Page, after “lesser and contained travelling fields”: edition `again o has been from the beginning of the analysis the place where conscious ob…`
+- p. 155: 118 words in the edition, 2 in Faded Page, after “analysis would exhibit 1 a”: edition `series of fields of presentation each travelling within the next higher field 2 …`
+- p. 156: 26 words in the edition, 6 in Faded Page, after “would then realize that this”: edition `is equivalent to saying that he consciously observes those acts of observation i…`
+- p. 156: 42 words in the edition, 2 in Faded Page, after “you have been led to”: edition `make a statement which is absolutely true and which you cannot possibly retract …`
+- p. 156: 3 words in the edition, 16 in Faded Page, after “initial statement it must be”: edition `consciously observed by…`
+- p. 156: 2 words in the edition, 20 in Faded Page, after “be consciously observed by a”: edition `tertiary act…`
+- p. 156: 85 words in the edition, 2 in Faded Page, after “tertiary act and so on”: edition `to infinity you are embarked upon the description of a serial process which has …`
+- p. 156: 112 words in the edition, 1 in Faded Page, after “10 and so on to”: edition `infinity it will be noticed that according to this analysis a man can be conscio…`
+- p. 159: 25 words in the edition, 0 in Faded Page, after “attention in all higher fields”: edition `which is simply a way of saying that it is the observer at infinity who is ultim…`
+- p. 168: 20 words in the edition, 0 in Faded Page, after “followed instantly by the last”: edition `and thus you get that curious blending of associated but really severallinksapar…`
+- p. 176: 0 words in the edition, 48 in Faded Page, after “the embryonic soul to think”
+- p. 180: 0 words in the edition, 35 in Faded Page, after “actuated by no motive whatsoever”
+- p. 185: 1392 words in the edition, 0 in Faded Page, after “determinate in all its parts”: edition `it is perhaps unnecessary to point out that the ultimate observer and the ultima…`
+- p. 192: 5 words in the edition, 26 in Faded Page, after “you the complete serial relation”: edition `note unless the present reader…`
+- p. 192: 86 words in the edition, 6 in Faded Page, after “unless the present reader is”: edition `interested in the science of physics he is recommended to skip this chapter phys…`
+- p. 192: 0 words in the edition, 44 in Faded Page, after “resulted from the discovery of”
+- p. 192: 17 words in the edition, 0 in Faded Page, after “even profounder change in the”: edition `situation the quantum appeared to correspond in some cryptic fashion to the actu…`
+- p. 192: 14 words in the edition, 1 in Faded Page, after “of a certain physical quantity”: edition `which had for long even in the days when it could be thought of…`
+- p. 192: 23 words in the edition, 0 in Faded Page, after “could be thought of as”: edition `nothing more concrete than mathematicophysical expression been recognized as by …`
+- p. 192: 22 words in the edition, 2 in Faded Page, after “physical quantity is called action”: edition `it must not be confounded with action in the conventional sense it is a quantity…`
+- p. 192: 3 words in the edition, 48 in Faded Page, after “kinetic energy multiplied by time”: edition `or momentum multiplied…`
+- p. 192: 2 words in the edition, 14 in Faded Page, after “time or momentum multiplied by”: edition `space but…`
+- p. 192: 2 words in the edition, 114 in Faded Page, after “by space but the general”: edition `reader need…`
+- p. 192: 13 words in the edition, 11 in Faded Page, after “make a mental picture of”: edition `what is signified by action is simply seeking for trouble and the layman…`
+- p. 193: 5 words in the edition, 33 in Faded Page, after “settle with himself that the”: edition `word when encountered means merely…`
+- p. 193: 15 words in the edition, 3 in Faded Page, after “when encountered means merely a”: edition `known but as yet unidentified fundamental entity action says professor eddington…`
+- p. 193: 0 words in the edition, 15 in Faded Page, after “thing in the real world”
+- p. 193: 0 words in the edition, 15 in Faded Page, after “world of physics although the”
+- p. 193: 4 words in the edition, 17 in Faded Page, after “of physics although the mind”: edition `passes it over because…`
+- p. 193: 35 words in the edition, 6 in Faded Page, after “passes it over because of”: edition `its lack of permanence and it is vaguely believed that the atomicity of action i…`
+- p. 193: 16 words in the edition, 2 in Faded Page, after “the precise formulation of the”: edition `theory of quanta of action has hitherto baffled physicists it is clear enough ho…`
+- p. 193: 35 words in the edition, 0 in Faded Page, after “any atoms of action in”: edition `terms of serialism we must think of these as little entities dotted so to say al…`
+- p. 193: 15 words in the edition, 10 in Faded Page, after “in field 1 before the”: edition `discovery of the quantum a principle called the principle of least action had fi…`
+- p. 193: 997 words in the edition, 1 in Faded Page, after “had firmly established itself as”: edition `one of the great basic generalizations of the science of physics the principle r…`
+- p. 197: 0 words in the edition, 46 in Faded Page, after “would extend in time 1”
+- p. 197: 30 words in the edition, 0 in Faded Page, after “extend in time 1 as”: edition `unbroken worldlines which in turn would extend in time 2 as worldplanes on that …`
+- p. 197: 29 words in the edition, 1 in Faded Page, after “system of travelling fields the”: edition `result would provide us with all that is essential to that serialism which this …`
+- p. 197: 37 words in the edition, 2 in Faded Page, after “there are atoms of action”: edition `more fundamental than electrons we can no longer regard the contents of field 2 …`
+- p. 197: 194 words in the edition, 0 in Faded Page, after “shows them as streams of”: edition `atoms more fundamental and higherdimensioned than are those of field 1 that modi…`
+- p. 198: 2 words in the edition, 13 in Faded Page, after “diagrams but each observer 1”: edition `would regard…`
+- p. 198: 1 words in the edition, 20 in Faded Page, after “observer 1 would regard the”: edition `field…`
+- p. 198: 20 words in the edition, 12 in Faded Page, after “would regard the field as”: edition `threedimensional and as travelling straight along his own worldline if we insist…`
+- p. 198: 51 words in the edition, 0 in Faded Page, after “a whole in some absolute”: edition `direction we have it that its path must lie somewhere between the two lighttrack…`
+- p. 198: 40 words in the edition, 4 in Faded Page, after “in a cube with time”: edition `2 as time this is clearly the relativity problem introduced anew in a higher sta…`
+- p. 199: 246 words in the edition, 0 in Faded Page, after “happen in our experience now”: edition `these field 1's are merely the intersections of the fixed diagonal reagents by t…`
+- p. 200: 15 words in the edition, 1 in Faded Page, after “intersection representing marriages and numerous”: edition `branchings maps from which it derives a commontoall map of pointevents separated…`
+- p. 201: 81 words in the edition, 0 in Faded Page, after “instead of with one alone”: edition `it would represent therefore in the second stage the connected field 2's of all …`
+- p. 202: 24 words in the edition, 1 in Faded Page, after “lines must close up to”: edition `conform otherwise we should have no field 1's at c and d when the field 2 networ…`
+- p. 202: 68 words in the edition, 1 in Faded Page, after “top of the figure but”: edition `this conforming of the field 2 lines to the changing shape of the substratum fig…`
+- p. 203: 65 words in the edition, 0 in Faded Page, after “substratum constitute the changeable individual”: edition `reagents ae ec and ed and the place of intersection between this universal field…`
+- p. 203: 14 words in the edition, 0 in Faded Page, after “a particular conscious observer 2”: edition `whose field 1 attention cannot move outside that shifting line for this individu…`
+- p. 203: 14 words in the edition, 1 in Faded Page, after “is merely a name for”: edition `that part of an observable substratum which coincides with is so to say covered…`
+- p. 203: 26 words in the edition, 1 in Faded Page, after “so to say covered by”: edition `the position of a travelling observer the general spacefilling field 2 is theref…`
+- p. 203: 0 words in the edition, 70 in Faded Page, after “changing parts of the substratum”
+- p. 203: 42 words in the edition, 3 in Faded Page, after “absolute field travelling over the”: edition `relativitist's absolute substratum of pointevents we must admit that this is ind…`
+- p. 204: 24 words in the edition, 0 in Faded Page, after “observer may change within the”: edition `area occupied by that observer he must be capable of conferring consciousness an…`
+- p. 204: 27 words in the edition, 1 in Faded Page, after “are merely parts of the”: edition `general observer but it does not plainly tell us why they are individual it is c…`
+- p. 204: 24 words in the edition, 5 in Faded Page, after “viduality on those parts of”: edition `the general observer which happen to be intersected by changing lines in the gen…`
+- p. 204: 61 words in the edition, 0 in Faded Page, after “a moment what that implies”: edition `but first we must note that the universal field 1 to which we referred earlier w…`
+- p. 205: 47 words in the edition, 0 in Faded Page, after “he is the provider of”: edition `consciousness to all those parts of himself which constitute the individual obse…`
+- p. 206: 220 words in the edition, 0 in Faded Page, after “back to our proper business”: edition `disciples of nietzsche will note that cyclicreturn theories whether these be jus…`
+- p. 208: 0 words in the edition, 29 in Faded Page, after “tendency is towards differentiation 4”
+- p. 208: 0 words in the edition, 1052 in Faded Page, after “is towards differentiation 4 it”
+- p. 208: 0 words in the edition, 14462 in Faded Page, after “differentiation 4 it points to”
+- p. 208: 4 words in the edition, 15 in Faded Page, after “to the existence of a”: edition `commontoall field 1 filling…`
+- p. 208: 1 words in the edition, 65 in Faded Page, after “commontoall field 1 filling all”: edition `space…`
+- p. 208: 2 words in the edition, 433 in Faded Page, after “all space not incompatible with”: edition `relativity theory…`
+- p. 208: 2 words in the edition, 16 in Faded Page, after “rate the primary essential for”: edition `the production…`
+- p. 208: 30 words in the edition, 4 in Faded Page, after “essential for the production of”: edition `anything in the nature of real telepathic intercommunication moreover the interc…`
+- p. 209: 23 words in the edition, 7 in Faded Page, after “association 10 23 24 25”: edition `26 27 attention 16 17 23 24 27 automaton 13 baldwin mark 25 27 body and mind 12 …`
+- p. 209: 405 words in the edition, 0 in Faded Page, after “brain 3 4 6 7”: edition `9 10 11 12 13 15 16 17 24 26 breathing 16 cinema 12 colour 4 5 6 7 8 9 12 18 19 …`
+- p. 210: 2 words in the edition, 89 in Faded Page, after “network 54 76 et seq”: edition `82 88…`
+- p. 210: 0 words in the edition, 70 in Faded Page, after “barrier between past and future”
+- p. 210: 6 words in the edition, 45 in Faded Page, after “future 54 87 88 coincidence”: edition `50 51 59 60 61 68…`
+- p. 210: 2 words in the edition, 46 in Faded Page, after “61 68 detail importance of”: edition `60 64…`
+- p. 210: 25 words in the edition, 1 in Faded Page, after “importance of 60 64 65”: edition `corroborative 60 63 65 corroborative 66 63 dreams examples of combination lock 5…`
+- p. 210: 47 words in the edition, 1 in Faded Page, after “69 dunne aeroplane 79 80”: edition `81 fractured leg 52 general leman 74 german spy 70 ladder 73 lionshooting 77 78 …`
+- p. 210: 1 words in the edition, 319 in Faded Page, after “event 62 63 range of”: edition `82…`
+- p. 210: 2 words in the edition, 43 in Faded Page, after “range of 82 happening before”: edition `53 75…`
+- p. 210: 2 words in the edition, 15 in Faded Page, after “past to future in dreams”: edition `54 82…`
+- p. 210: 42 words in the edition, 28 in Faded Page, after “in dreams 54 82 integration”: edition `63 69 90 present moment travelling 54 relativity 76 society for psychical resear…`
+- p. 211: 31 words in the edition, 8 in Faded Page, after “waking experiments 83 et seq”: edition `analytical devices 116 bergson 114 117 118 119 120 121 brain states their relati…`
+- p. 211: 21 words in the edition, 3 in Faded Page, after “of 100 101 economy of”: edition `hypotheses 117 119 eddington's views 109 einstein's theory 108 events 113 object…`
+- p. 211: 13 words in the edition, 6 in Faded Page, after “116 explanation limiting conditions of”: edition `our 91 92 extension prior to dimensions 106 107 108 109 110 field…`
+- p. 211: 16 words in the edition, 12 in Faded Page, after “108 109 110 field of”: edition `observation travelling 96 97 98 100 104 110 114 115 116 freewill 92 hinton's the…`
+- p. 211: 2 words in the edition, 18 in Faded Page, after “hinton's theory 99 et seq”: edition `hypotheses economy…`
+- p. 211: 15 words in the edition, 3 in Faded Page, after “et seq hypotheses economy of”: edition `117 119 intervention 91 92 maninthestreet's notion 95 et seq matter in relativit…`
+- p. 211: 1 words in the edition, 36 in Faded Page, after “moment 92 in bergson's theory”: edition `121…`
+- p. 211: 186 words in the edition, 3 in Faded Page, after “108 motion absolute and apparent”: edition `103 104 observer indefinite in relativity 110 111 observer's worldline 107 108 1…`
+- p. 212: 37 words in the edition, 2 in Faded Page, after “law of 154 159 161”: edition `162 178 179 dream wandering of 159 160 161 168 169 a matter of habit 161 162 171…`
+- p. 212: 159 words in the edition, 1 in Faded Page, after “177 employed in intervention 167”: edition `178 179 184 connection with context 173 174 of the superlative and the synthetic…`
+- p. 212: 151 words in the edition, 10 in Faded Page, after “204 field 2 spacefilling 201”: edition `et seq network of individual observers in 200 et seq fields of different observe…`
+- p. 213: 3 words in the edition, 13 in Faded Page, after “field 1 177 path absolute”: edition `151 185 198…`
+- p. 213: 2 words in the edition, 51 in Faded Page, after “185 198 physics serialism in”: edition `195 196…`
+- p. 213: 3 words in the edition, 24 in Faded Page, after “194 eddington's identification with action”: edition `194 195 196…`
+- p. 213: 8 words in the edition, 29 in Faded Page, after “1 140 149 serialism of”: edition `150 155 191 reagent i universal spacefilling 203…`
+- p. 213: 5 words in the edition, 38 in Faded Page, after “fields 199 et seq relativity”: edition `131 132 133 192 197…`
+- p. 213: 2 words in the edition, 20 in Faded Page, after “151 sleep value to mind”: edition `180 181…`
+- p. 213: 8 words in the edition, 23 in Faded Page, after “181 space dimensions criterion of”: edition `137 143 144 space serial 139 144 148…`
+- p. 213: 2 words in the edition, 20 in Faded Page, after “survival 162 163 synthetic observer”: edition `205 208…`
+- p. 213: 0 words in the edition, 69 in Faded Page, after “synthetic observer 205 208 time”
+- p. 213: 1 words in the edition, 32 in Faded Page, after “differs from arrangement in parallel”: edition `143…`
+- p. 213: 27 words in the edition, 22 in Faded Page, after “evidence of possibility of freewill”: edition `179 h g wells in the sunday express i find it a fantastically interesting book i…`
+- p. 214: 18 words in the edition, 18 in Faded Page, after “think most imaginative people will”: edition `be stirred by the queer things he has advanced in it i do not think it has yet…`
+- p. 214: 63 words in the edition, 1 in Faded Page, after “think it has yet been”: edition `given nearly enough attention the outline the day may come will probably come wh…`
+- p. 214: 555 words in the edition, 3 in Faded Page, after “use for mr dunne to”: edition `hide his light under the bushel of his title for his bushel contains full measur…`

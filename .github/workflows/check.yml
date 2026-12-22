@@ -48,6 +48,11 @@ jobs:
           # every list is at zero
           ! grep -hE '\*\*[1-9][0-9]*\*\*' proofreading/worklist.md
 
+      - name: The comparison with Faded Page's text is at zero
+        run: |
+          # compare_retyped.py needs Faded Page's text, which is not in the repository: check the committed result
+          ! grep -hE '\*\*[1-9][0-9]*\*\*' proofreading/retyped.md
+
       - name: The committed files are up to date
         run: |
           # the EPUB records when it was built; compare everything else
