@@ -121,6 +121,7 @@ scripts/
   find_italics.py      turns that into the list of italics
   find_small_print.py  the paragraphs in smaller type
   crop_figures.py      crops the figures from the scan
+  make_release.py      builds, checks and publishes a GitHub release
   tools/               the Apple Vision helpers the scripts compile
 proofreading/    the worklist, the book's own mistakes, the italics and small-print lists, and the scan readings
 docs/            the plan

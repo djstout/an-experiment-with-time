@@ -249,6 +249,36 @@ def join_lines(b):
     return s
 
 
+def double_quotes(s):
+    """Curl the straight double quotes of one paragraph. A mark after a space, a dash, a bracket, an italic tag or the
+    start opens; one before a space or punctuation closes. The OCR sometimes spaces a mark on both sides
+    (`the " images " is`): that one is decided by whether a quotation is open."""
+    out, open_, i = [], False, 0
+    for m in re.finditer(r' *["“”] *', s):
+        before = s[:m.start()]
+        after = s[m.end():m.end() + 1]
+        spaced_before = m.group().startswith(" ") or not before or before[-1] in "(—[\x04\x01" or before.endswith("<i>")
+        spaced_after = m.group().endswith(" ") or not after or after in ".,;:!?)]—\x03" or s[m.end():].startswith("</i>")
+        if "“" in m.group() or "”" in m.group():        # curled already: keep it, and count it
+            opening = "“" in m.group()
+        elif re.search(r"[:;]$", s[:m.start()].rstrip()) and after.isupper():   # enquired : " Did
+            opening = True
+        elif spaced_before and not spaced_after:
+            opening = True
+        elif spaced_after and not spaced_before:
+            opening = False
+        else:
+            opening = not open_
+        out.append(s[i:m.start()])
+        if opening:
+            out.append((" " if m.group().startswith(" ") and before else "") + "“")
+        else:
+            out.append("”" + (" " if m.group().endswith(" ") and after not in ",;:!?)]" else ""))   # ". . ." keeps its space
+        open_, i = opening, m.end()
+    out.append(s[i:])
+    return "".join(out)
+
+
 def typeset(s):
     """Escape, then set quotation marks, apostrophes, dashes and spacing."""
     s = html.unescape(s)
@@ -265,8 +295,7 @@ def typeset(s):
     s = re.sub(r"(?<![A-Za-z‘“])([A-Z])[\"”](?=[A-Z\s,.;:)—]|$)", "\\1″", s)       # O" -> O″
     s = re.sub(r"(?<![A-Za-z‘“])([A-Z]|([a-z])\\2)['’](?=[A-Z\s,.;:)?—]|$)", "\\1′", s)  # O' -> O′, pp' -> pp′
     # straight double quotes: opening after a space, a dash, a bracket or the start; closing otherwise
-    s = re.sub(r'(^|[\s(—\[\x04\x01])"\s*', lambda m: m.group(1) + "“", s)
-    s = s.replace('"', "”")
+    s = double_quotes(s)
     s = re.sub(r"“\s+", "“", s)
     s = re.sub(r"\s+”", "”", s)
     s = re.sub(r"(^|[\s(—\[“\x04\x01])'", lambda m: m.group(1) + "‘", s)
@@ -655,7 +684,7 @@ def render_press(sec):
 
 
 # The Reader's Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
+EDITION, EDITION_YEAR, EDITOR = "1.2", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/an-experiment-with-time"
 
 
