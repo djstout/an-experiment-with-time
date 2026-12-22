@@ -28,14 +28,14 @@ read it comfortably on a phone or e-reader, or print it.
 
 ### The Reader's Edition
 
-| | |
+| File | Description |
 |---|---|
 | [**EPUB**](https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: footnotes pop up, and the contents, figures and index are a tap away. |
 | [**PDF**](https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf) | For a computer, or for printing: 200 pages at 6 × 9 inches, with every link working. |
 
 ### The original book
 
-| | |
+| File | Description |
 |---|---|
 | [**PDF**](https://archive.org/download/DunneAnExperimentWithTime/Dunne-AnExperimentWithTime.pdf) | The 1929 second edition as scanned, page by page. Use it to check anything in this edition. |
 
