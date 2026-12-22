@@ -575,6 +575,7 @@ def title_page(sec):
   <p class="book-author-sub">Second Edition</p>
   <p class="colophon-small">London: A. &amp; C. Black, Ltd. · 4, 5 &amp; 6 Soho Square, W. 1 · 1929</p>
   <p class="colophon-note">First published in March, 1927. Second Edition published in 1929.</p>
+  <p class="colophon-small">Reader’s Edition {EDITION} · Prepared by {EDITOR}</p>
 </div>""")
 
 
@@ -652,6 +653,20 @@ def render_press(sec):
 # Packaging
 # ---------------------------------------------------------------------------------------------------------------
 
+
+# The Reader's Edition: its number (raise it for each release) and who prepared it
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
+REPO = "https://github.com/djstout/an-experiment-with-time"
+
+
+def edition_credit():
+    """The section that says which edition this is, who prepared it, and where to find the latest version."""
+    return (f'<h2 class="section-heading">This Edition</h2>'
+            f'<p class="first">Reader’s Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
+            f'<p>The latest version, the scan it was made from and the scripts that build it are at '
+            f'<a href="{REPO}">{REPO.removeprefix("https://")}</a>, where you can also report a mistake.</p>')
+
+
 def about_page():
     return page_doc("About This Edition", header("", "About This Edition") + """
 <p class="first">This Reader’s Edition follows the second edition of <i>An Experiment with Time</i>, published by
@@ -661,7 +676,8 @@ the author’s <a href="note.xhtml">Note on the Second Edition</a>; the differen
 against two further readings of the same scan. The figures are cropped from the scan’s full-resolution page
 images. The 1929 page numbers are kept: your reader’s “go to page” uses them, and the index links to them.</p>
 <p>The book sets some passages in smaller type, “written more especially for the critic”, as Dunne explains in
-Chapter I. This edition does not yet show which ones they are. Nor does it yet restore the book’s italics.</p>""")
+Chapter I; this edition sets them smaller too, and restores the book’s italics. Both were recovered by measuring
+the scan, so an occasional one may be missing or wrong.</p>""" + edition_credit())
 
 
 def toc_entries(chapters):
@@ -748,6 +764,8 @@ def opf(files, images, has_cover):
 <dc:identifier id="bookid">{BOOK_ID}</dc:identifier>
 <dc:title>An Experiment with Time</dc:title>
 <dc:creator>J. W. Dunne</dc:creator>
+<dc:contributor id="editor">{EDITOR}</dc:contributor>
+<meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
 <dc:date>1929</dc:date>
 <dc:publisher>Reader's Edition</dc:publisher>
