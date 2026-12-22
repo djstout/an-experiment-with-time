@@ -419,3 +419,9 @@ p.idx-pb {
   text-indent: 0;
   line-height: 0;
 }
+
+/* The passages the book sets in smaller type, "written more particularly for specialists" */
+p.small-print {
+  font-size: 0.88em;
+  line-height: 1.45;
+}

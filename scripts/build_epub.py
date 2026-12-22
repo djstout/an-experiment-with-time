@@ -80,6 +80,22 @@ PROOFREADING = [
     # pp. 139 and 145: the OCR's maths markup for an italic pp′
     (146, "$ pp' $", "<i>pp′</i>"),
     (152, "$ pp' $", "<i>pp′</i>"),
+    # found by comparing the OCR with two other readings of the scan (scripts/find_ocr_errors.py)
+    (41, "having been invalidated home", "having been invalided home"),
+    (64, "nineteenths of a", "nine-tenths of a"),
+    (73, "attentively revisalizing", "attentively revisualizing"),
+    (91, "as showing the 82", "as showing the"),                         # the page number at the foot
+    # the OCR "corrected" the book's spelling; kept as printed (see proofreading/book-errors.md)
+    (97, "soft, faintly felt", "soft, taintly felt"),
+    (117, "Neither of these Relativist additions have any determining influence",
+     "Neither of these Relativitist additions have any determinating influence"),
+    (145, "a spatial cross-section", "a spacial cross-section"),
+    (180, "relations of spatial position and spatial motion", "relations of spacial position and spacial motion"),
+    (199, "shortly before the Relativist landsilde", "shortly before the Relativitist landsilde"),
+    (222, "unusual that I fear it may be passed over", "unusal that I fear it may be passed over"),
+    # pp. 8 and 22: run-in headings in small capitals, which the OCR gave in lower case
+    (17, "Physics.—", "PHYSICS.—"),
+    (31, "Generic Images.—", "GENERIC IMAGES.—"),
     # p. 212: the heading of the index to Part V
     (219, "Action, 159, 192 et seq.", "## PART V\n\nAction, 159, 192 et seq."),
 ]
@@ -95,7 +111,61 @@ DROPPED_FOOTNOTES = {
 # Reading the OCR
 # ---------------------------------------------------------------------------------------------------------------
 
-def load_pages():
+# Dunne numbers his Times, fields and observers ("Time 1", "field 1", "observer 1"). The book's old-style figure 1
+# looks like a capital I, and the OCR reads it either way: always a number.
+NUMBERED_TERM = re.compile(r"\b(Time|field|observer)( )I(?![A-Za-z])")
+
+
+ITALICS = ROOT / "proofreading" / "italics.md"
+SMALL_PRINT = ROOT / "proofreading" / "small-print.md"
+SMALL = "\x05"          # marks a paragraph the book sets in smaller type
+
+
+def start_key(s):
+    """The first letters of a paragraph, for matching it against a list whatever its spacing or hyphens."""
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"<[^>]+>", "", s).lower())[:30]
+
+
+def small_print():
+    if not SMALL_PRINT.exists():
+        return set()
+    return {(int(p), start_key(b)) for p, b in
+            re.findall(r"^\| (\d+) \| ([^|]+?) \|$", SMALL_PRINT.read_text(encoding="utf-8"), re.M)}
+
+
+def apply_italics(pages):
+    """Set the phrases listed in proofreading/italics.md (made by find_italics.py) in italics."""
+    if not ITALICS.exists():
+        return 0
+    rows = re.findall(r"^\| (\d+) \| (\d+) \| (.+?) \| (?:keep)? ?\|$", ITALICS.read_text(encoding="utf-8"), re.M)
+    # (rows marked `drop` do not match, and so are skipped)
+    done = 0
+    for pdf, n, phrase in sorted(rows, key=lambda r: (int(r[0]), -len(r[2]))):
+        pdf, n = int(pdf), int(n)
+        text = pages.get(pdf, "")
+        # the phrase as listed has spaces where the page may have line breaks
+        rx = re.compile(r"\s+".join(re.escape(w) for w in phrase.split(" ")))
+        found = list(rx.finditer(text))
+        if len(found) < n:
+            sys.exit(f"italics.md: {phrase!r} occurs {len(found)} times on scan page {pdf}, not {n} or more")
+        m = found[n - 1]
+        if text.endswith("<i>", 0, m.start()):
+            continue
+        pages[pdf] = text[:m.start()] + "<i>" + m.group() + "</i>" + text[m.end():]
+        done += 1
+    paras = re.findall(r"^\| (\d+) \| ([^|]+?) \|$", ITALICS.read_text(encoding="utf-8").split("## Whole paragraphs")[-1], re.M)
+    for pdf, begins in paras:
+        pdf = int(pdf)
+        rx = re.compile(r"(^\s*|\n\s*\n)(" + r"\s+".join(re.escape(w) for w in begins.split()) + r"(?:.|\n(?!\n))*)")
+        m = rx.search(pages[pdf])
+        if not m:
+            sys.exit(f"italics.md: no paragraph on scan page {pdf} begins {begins!r}")
+        pages[pdf] = pages[pdf][:m.start(2)] + "<i>" + m.group(2).rstrip() + "</i>" + pages[pdf][m.start(2) + len(m.group(2).rstrip()):]
+        done += 1
+    return done
+
+
+def load_pages(italics=True):
     raw = OCR.read_text(encoding="utf-8")
     pages = {int(n): body for n, body in re.findall(r"<!-- Page (\d+) -->\n(.*?)(?=<!-- Page |\Z)", raw, re.S)}
     for pdf, wrong, right in PROOFREADING:
@@ -103,6 +173,9 @@ def load_pages():
         if n != 1:
             sys.exit(f"PROOFREADING: {wrong!r} occurs {n} times on scan page {pdf}, not once")
         pages[pdf] = pages[pdf].replace(wrong, right)
+    pages = {pdf: NUMBERED_TERM.sub(r"\1\g<2>1", t) for pdf, t in pages.items()}
+    if italics:
+        apply_italics(pages)
     return pages
 
 
@@ -179,7 +252,8 @@ def join_lines(b):
 def typeset(s):
     """Escape, then set quotation marks, apostrophes, dashes and spacing."""
     s = html.unescape(s)
-    s = re.sub(r"<i>(.*?)</i>", "\x01\\1\x02", s)
+    s = re.sub(r"\(([a-h])\)", r"(<i>\1</i>)", s)        # the book italicizes lettered cases: (a), (b)
+    s = flat_italics(s.replace("<i>", "\x01").replace("</i>", "\x02"))
     s = html.escape(s, quote=False)
     s = s.replace("\x01", "<i>").replace("\x02", "</i>")
     s = re.sub(r"\s+([:;!?])", r"\1", s)                       # "then :" -> "then:"
@@ -191,16 +265,32 @@ def typeset(s):
     s = re.sub(r"(?<![A-Za-z‘“])([A-Z])[\"”](?=[A-Z\s,.;:)—]|$)", "\\1″", s)       # O" -> O″
     s = re.sub(r"(?<![A-Za-z‘“])([A-Z]|([a-z])\\2)['’](?=[A-Z\s,.;:)?—]|$)", "\\1′", s)  # O' -> O′, pp' -> pp′
     # straight double quotes: opening after a space, a dash, a bracket or the start; closing otherwise
-    s = re.sub(r'(^|[\s(—\[\x04])"\s*', lambda m: m.group(1) + "“", s)
+    s = re.sub(r'(^|[\s(—\[\x04\x01])"\s*', lambda m: m.group(1) + "“", s)
     s = s.replace('"', "”")
     s = re.sub(r"“\s+", "“", s)
     s = re.sub(r"\s+”", "”", s)
-    s = re.sub(r"(^|[\s(—\[“\x04])'", lambda m: m.group(1) + "‘", s)
+    s = re.sub(r"(^|[\s(—\[“\x04\x01])'", lambda m: m.group(1) + "‘", s)
     s = s.replace("'", "’")
     s = re.sub(r"‘\s+", "‘", s)
     s = re.sub(r"\s+’(?=[\s,.;:—”)]|$)", "’", s)
     s = re.sub(r"\s{2,}", " ", s).strip()
     return re.sub(r"\x03([^\x04]+)\x04", lambda m: pb(m.group(1)), s)
+
+
+def flat_italics(s):
+    """Italics inside italics (a lettered case in an italic paragraph) are just italics."""
+    out, depth = [], 0
+    for ch in s:
+        if ch == "\x01":
+            depth += 1
+            if depth > 1:
+                continue
+        elif ch == "\x02":
+            depth -= 1
+            if depth > 0:
+                continue
+        out.append(ch)
+    return "".join(out)
 
 
 def small_caps_opening(s):
@@ -232,7 +322,7 @@ def pb(label):
 
 def runs_on(prev, text):
     """Does `text` continue the paragraph `prev`? Only when `prev` stops mid-sentence."""
-    prev = re.sub(r"\x03[^\x04]*\x04", "", prev).rstrip()
+    prev = re.sub(r"\x03[^\x04]*\x04|</?i>|\x05", "", prev).rstrip()
     if not prev or prev.upper() == prev:          # a headline in capitals ("EXPEDITION AT KHARTOUM")
         return False
     if prev.endswith("-") and not prev.endswith("--"):
@@ -263,7 +353,8 @@ class Section:
         while k >= 0 and self.items[k][0] == "fig":
             k -= 1
         last = self.items[k] if k >= 0 else None
-        if kind == "p" and joinable and last and last[0] == "p" and runs_on(last[1], text):
+        if kind == "p" and joinable and last and last[0] == "p" and runs_on(last[1], text.lstrip(SMALL)):
+            text = text.lstrip(SMALL)
             # a paragraph that the OCR, a page end or a figure broke in two
             if last[1].rstrip().endswith("-"):
                 left = last[1].rstrip()
@@ -292,6 +383,7 @@ def build_sections(pages):
     index = Section("index.xhtml", "Index")
     press = Section("press.xhtml", "Some Press Notices of the First Edition")
 
+    small = small_print()
     current = None
     for pdf in sorted(pages):
         if pdf <= 5 or pdf >= 223:
@@ -318,12 +410,36 @@ def build_sections(pages):
             if kind == "note":
                 current.notes.append((pdf, text))
                 continue
+            if kind == "p" and any(start_key(text).startswith(k) for p, k in small if p == pdf):
+                text = SMALL + text
             current.add(kind, text, joinable=current is not index)
         if pdf in DROPPED_FOOTNOTES:
             current.notes.append((pdf, DROPPED_FOOTNOTES[pdf]))
 
     sections += [note, letter] + chapters + [index, press]
+    for sec in chapters:
+        fill_small_print(sec)
     return sections, chapters, index, press
+
+
+def fill_small_print(sec):
+    """Short paragraphs (too short to measure) between two in small print are small print too."""
+    paras = [it for it in sec.items if it[0] == "p"]
+    is_small = [SMALL in it[1] for it in paras]
+    i = 0
+    while i < len(paras):
+        if is_small[i]:
+            j = i + 1
+            while j < len(paras) and not is_small[j] and j - i <= 3:
+                j += 1
+            gap = paras[i + 1:j]
+            if gap and j < len(paras) and is_small[j] and all(len(re.sub(r"\x03[^\x04]*\x04", "", it[1])) < 250 for it in gap):
+                for it in gap:
+                    m = re.match(r"((?:\x03[^\x04]*\x04)*)", it[1])
+                    it[1] = m.group(1) + SMALL + it[1][m.end():]
+            i = max(j, i + 1)
+        else:
+            i += 1
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -397,7 +513,8 @@ def render_items(sec, first_word_caps=True):
             out.append(f'<p class="scene-break">{typeset(marks)}* * *</p>')
             first = True
             continue
-        t = typeset(text)
+        small_type = SMALL in text
+        t = typeset(text.replace(SMALL, ""))
 
         def mark(m):
             refs.append(1)
@@ -412,7 +529,8 @@ def render_items(sec, first_word_caps=True):
         t = after_marks(t, run_in)
         if first and first_word_caps:
             t = after_marks(t, small_caps_opening)
-        out.append(f'<p class="first">{t}</p>' if first else f"<p>{t}</p>")
+        cls = " ".join(c for c, on in (("first", first), ("small-print", small_type)) if on)
+        out.append(f'<p class="{cls}">{t}</p>' if cls else f"<p>{t}</p>")
         first = False
     return out, len(refs)
 
@@ -495,7 +613,7 @@ def render_index(sec, where):
                 sub_of = None
             continue
         t = small_caps_opening(t) if re.match(r"[A-Z]{2}", t) else t     # the book sets each list's first word in capitals
-        body = re.sub(r"((?:,|;|—|–|-)\s*)(\d{1,3})(?=\s*(?:,|;|\.|$|et seq|–|-))", link, t)
+        body = re.sub(r"((?:,|;|—|–|-)\s*)(\d{1,3})(?=\s*(?:<i>)?(?:,|;|\.|$|et\b|–|-))", link, t)
         plain = re.sub(r"<[^>]+>", "", body)
         if plain.rstrip().endswith("(continued):"):
             marks = "".join(re.findall(r'<span class="pb"[^>]*></span>', body))
