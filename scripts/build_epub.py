@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Reader's Edition EPUB of *An Experiment with Time* (J. W. Dunne, 2nd edition, 1929).
+"""Build the Anamnesis Edition EPUB of *An Experiment with Time* (J. W. Dunne, 2nd edition, 1929).
 
     python3 scripts/build_epub.py      # writes build/An Experiment with Time.epub
 
@@ -643,7 +643,7 @@ def header(kicker, h1, sub=None):
 def title_page(sec):
     marks = typeset("".join(sec.pending))
     return page_doc("An Experiment with Time", f"""<div class="title-page" epub:type="titlepage">{marks}
-  <p class="edition-tag">1929 · Reader’s Edition</p>
+  <p class="edition-tag">1929 · Anamnesis Edition</p>
   <h1 class="book-title">An Experiment<br/>with Time</h1>
   <hr class="ornament-rule"/>
   <p class="book-by">By</p>
@@ -651,7 +651,7 @@ def title_page(sec):
   <p class="book-author-sub">Second Edition</p>
   <p class="colophon-small">London: A. &amp; C. Black, Ltd. · 4, 5 &amp; 6 Soho Square, W. 1 · 1929</p>
   <p class="colophon-note">First published in March, 1927. Second Edition published in 1929.</p>
-  <p class="colophon-small">Reader’s Edition {EDITION} · Prepared by {EDITOR}</p>
+  <p class="colophon-small">Anamnesis Edition {EDITION} · Prepared by {EDITOR}</p>
 </div>""")
 
 
@@ -733,22 +733,22 @@ def render_press(sec):
 # ---------------------------------------------------------------------------------------------------------------
 
 
-# The Reader's Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.3", "2026", "Daniel Stout II"
+# The Anamnesis Edition: its number (raise it for each release) and who prepared it
+EDITION, EDITION_YEAR, EDITOR = "1.4", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/an-experiment-with-time"
 
 
 def edition_credit():
     """The section that says which edition this is, who prepared it, and where to find the latest version."""
     return (f'<h2 class="section-heading">This Edition</h2>'
-            f'<p class="first">Reader’s Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
+            f'<p class="first">Anamnesis Edition {EDITION}, {EDITION_YEAR}. Prepared by {EDITOR}.</p>'
             f'<p>The latest version, the scan it was made from and the scripts that build it are at '
             f'<a href="{REPO}">{REPO.removeprefix("https://")}</a>, where you can also report a mistake.</p>')
 
 
 def about_page():
     return page_doc("About This Edition", header("", "About This Edition") + """
-<p class="first">This Reader’s Edition follows the second edition of <i>An Experiment with Time</i>, published by
+<p class="first">This Anamnesis Edition follows the second edition of <i>An Experiment with Time</i>, published by
 A. &amp; C. Black in London in 1929. It is the first edition’s text with the corrections and additions listed in
 the author’s <a href="note.xhtml">Note on the Second Edition</a>; the differences from 1927 are not marked.</p>
 <p>The text was read from the Internet Archive’s scan of the book (<i>DunneAnExperimentWithTime</i>) and checked
@@ -786,7 +786,7 @@ def contents_page(chapters):
                 '<li><a href="index.xhtml">Index</a></li>'
                 '<li><a href="press.xhtml">Some Press Notices of the First Edition</a></li>'
                 '<li><a href="about.xhtml">About This Edition</a></li></ul>')
-    return page_doc("Contents", header("Reader’s Edition", "Contents") + "\n".join(rows))
+    return page_doc("Contents", header("Anamnesis Edition", "Contents") + "\n".join(rows))
 
 
 def nav_doc(chapters, page_targets):
@@ -848,7 +848,7 @@ def opf(files, images, has_cover):
 <meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
 <dc:date>1929</dc:date>
-<dc:publisher>Reader's Edition</dc:publisher>
+<dc:publisher>Anamnesis Edition</dc:publisher>
 <dc:description>The second edition (London: A. &amp; C. Black, 1929), rebuilt from a scan.</dc:description>
 <dc:source>https://archive.org/details/DunneAnExperimentWithTime</dc:source>
 <meta property="dcterms:modified">{modified}</meta>

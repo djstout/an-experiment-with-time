@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="artwork/cover.jpg" alt="Cover of the Reader's Edition: An Experiment with Time, by J. W. Dunne, 1929" width="260">
+  <img src="artwork/cover.jpg" alt="Cover of the Anamnesis Edition: An Experiment with Time, by J. W. Dunne, 1929" width="260">
 </p>
 
 <h1 align="center">An Experiment with Time</h1>
 
 <p align="center">
   <em>by J. W. Dunne, second edition (London: A. &amp; C. Black, 1929)</em><br>
-  A Reader's Edition for phones, e-readers and print
+  An Anamnesis Edition for phones, e-readers and print
 </p>
 
 <p align="center">
-  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub"><b>Reader's Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf"><b>Reader's Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub"><b>Anamnesis Edition EPUB</b></a> ·
+  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf"><b>Anamnesis Edition PDF</b></a><br>
   <a href="https://archive.org/download/DunneAnExperimentWithTime/Dunne-AnExperimentWithTime.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/an-experiment-with-time/releases">All releases</a>
 </p>
@@ -26,7 +26,7 @@ read it comfortably on a phone or e-reader, or print it.
 
 ## Downloads
 
-### The Reader's Edition
+### The Anamnesis Edition
 
 | File | Description |
 |---|---|

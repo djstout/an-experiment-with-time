@@ -4,7 +4,7 @@ Every row was checked against the scan (`original/An Experiment with Time (1929,
 
 ## Kept as printed
 
-Misprints and unusual spellings in the 1929 book. The Reader's Edition keeps them: it is a record of the book, and
+Misprints and unusual spellings in the 1929 book. The Anamnesis Edition keeps them: it is a record of the book, and
 some of them may be Dunne's own choices.
 
 | Page | Printed | Note |

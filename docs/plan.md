@@ -1,4 +1,4 @@
-# Plan: An Experiment with Time — Reader's Edition
+# Plan: An Experiment with Time — Anamnesis Edition
 
 Folder: `~/Projects/Readers Editions/Dunne - An Experiment with Time (1929)` (created, empty). Modelled on the Stout & Allied Families project.
 
@@ -7,7 +7,7 @@ Folder: `~/Projects/Readers Editions/Dunne - An Experiment with Time (1929)` (cr
   an extract from Eddington's 1928 letter, a new footnote, an index by Parts and press notices.
   It is the fuller book with no extra rights questions.
 - The 1927 → 1929 differences are not marked; the note on the text names the edition and lists what 1929 added.
-- Repo: the same GitHub account (djstout), private for now; titled "An Experiment with Time — Reader's Edition", as Stout's is.
+- Repo: the same GitHub account (djstout), private for now; titled "An Experiment with Time — Anamnesis Edition", as Stout's is.
 
 ## 1. Sources and rights
 - Dunne died in 1949: public domain in the UK and EU since 2020; in the US the 1929 edition has been free since 2025.
