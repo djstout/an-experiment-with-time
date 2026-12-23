@@ -60,7 +60,7 @@ def main():
             fig = region.crop((max(0, ink[0] - pad), max(0, ink[1] - pad),
                                min(region.width, ink[2] + pad), min(region.height, ink[3] + pad)))
             fig = fig.point(lambda v: 255 if v > 215 else int(v * 255 / 215))
-            fig.save(OUT / f"fig{n:02d}.png", optimize=True)
+            fig.convert("RGB").save(OUT / f"fig{n:02d}.png", optimize=True)    # RGB: KOReader shows grayscale as a blank box
             print(f"Fig. {n}: scan page {pdf}, {fig.width} × {fig.height}")
 
 
