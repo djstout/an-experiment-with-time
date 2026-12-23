@@ -1,6 +1,6 @@
 # Plan: An Experiment with Time — Anamnesis Edition
 
-Folder: `~/Projects/Readers Editions/Dunne - An Experiment with Time (1929)` (created, empty). Modelled on the Stout & Allied Families project.
+Folder: `~/Projects/Anamnesis Editions/Dunne - An Experiment with Time (1929)` (created, empty). Modelled on the Stout & Allied Families project.
 
 ## Decisions
 - Edition: the 1929 second edition (A. & C. Black). It is the 1927 text plus a contents list, an introductory note,
