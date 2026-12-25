@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub"><b>Anamnesis Edition EPUB</b></a> ·
-  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf"><b>Anamnesis Edition PDF</b></a><br>
+  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf"><b>Anamnesis Edition PDF</b></a> ·
+  <a href="https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.mobi"><b>Kindle MOBI</b></a><br>
   <a href="https://archive.org/download/DunneAnExperimentWithTime/Dunne-AnExperimentWithTime.pdf">Original book (PDF)</a> ·
   <a href="https://github.com/djstout/an-experiment-with-time/releases">All releases</a>
 </p>
@@ -32,6 +33,7 @@ read it comfortably on a phone or e-reader, or print it.
 |---|---|
 | [**EPUB**](https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.epub) | For a phone, tablet or e-reader: Apple Books, KOReader, Kobo, Moon+ Reader, ReadEra, Thorium and others. This is the edition at its best: footnotes pop up, and the contents, figures and index are a tap away. |
 | [**PDF**](https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.pdf) | For a computer, or for printing: 200 pages at 6 × 9 inches, with every link working. |
+| [**MOBI**](https://github.com/djstout/an-experiment-with-time/releases/latest/download/An.Experiment.with.Time.mobi) | For a Kindle: its web browser downloads this file straight to the Kindle (a Kindle's browser will not download an EPUB). It reads like the EPUB, with the same links and notes. |
 
 ### The original book
 
